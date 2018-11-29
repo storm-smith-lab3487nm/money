@@ -2,9 +2,9 @@
   "iso_numeric": 937,
   "code": "VEF",
   "name": "Venezuelan Bolívar",
-  "symbol": "Bs",
+  "symbol": "Bs.F",
   "alternate_symbols": [
-    "Bs.F"
+    "Bs"
   ],
   "subunit": "Céntimo",
   "subunit_to_unit": 100,
