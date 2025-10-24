@@ -1,0 +1,739 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+<meta http-equiv="X-UA-Compatible" content="IE=edge">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="generator" content="Crystal Docs 1.17.1">
+<meta name="crystal_docs.project_version" content="master">
+<meta name="crystal_docs.project_name" content="money">
+
+
+
+<link href="../css/style.css" rel="stylesheet" type="text/css" />
+<script type="text/javascript" src="../js/doc.js"></script>
+
+  <meta name="repository-name" content="money">
+  <title>Money::Formatting - money master</title>
+  <script type="text/javascript">
+    CrystalDocs.base_path = "../";
+  </script>
+</head>
+<body>
+
+<svg class="hidden">
+  <symbol id="octicon-link" viewBox="0 0 16 16">
+    <path fill="currentColor" fill-rule="evenodd" d="M4 9h1v1H4c-1.5 0-3-1.69-3-3.5S2.55 3 4 3h4c1.45 0 3 1.69 3 3.5 0 1.41-.91 2.72-2 3.25V8.59c.58-.45 1-1.27 1-2.09C10 5.22 8.98 4 8 4H4c-.98 0-2 1.22-2 2.5S3 9 4 9zm9-3h-1v1h1c1 0 2 1.22 2 2.5S13.98 12 13 12H9c-.98 0-2-1.22-2-2.5 0-.83.42-1.64 1-2.09V6.25c-1.09.53-2 1.84-2 3.25C6 11.31 7.55 13 9 13h4c1.45 0 3-1.69 3-3.5S14.5 6 13 6z"></path>
+  </symbol>
+</svg>
+<input type="checkbox" id="sidebar-btn">
+<label for="sidebar-btn" id="sidebar-btn-label">
+  <svg class="open" xmlns="http://www.w3.org/2000/svg" height="2em" width="2em" viewBox="0 0 512 512"><title>Open Sidebar</title><path fill="currentColor" d="M80 96v64h352V96H80zm0 112v64h352v-64H80zm0 112v64h352v-64H80z"></path></svg>
+  <svg class="close" xmlns="http://www.w3.org/2000/svg" width="2em" height="2em" viewBox="0 0 512 512"><title>Close Sidebar</title><path fill="currentColor" d="m118.6 73.4-45.2 45.2L210.7 256 73.4 393.4l45.2 45.2L256 301.3l137.4 137.3 45.2-45.2L301.3 256l137.3-137.4-45.2-45.2L256 210.7Z"></path></svg>
+</label>
+<div class="sidebar">
+  <div class="sidebar-header">
+    <div class="search-box">
+      <input type="search" class="search-input" placeholder="Search..." spellcheck="false" aria-label="Search">
+    </div>
+
+    <div class="project-summary">
+      <h1 class="project-name">
+        <a href="../index.html">
+          money
+        </a>
+      </h1>
+
+      <span class="project-version">
+        master
+      </span>
+    </div>
+  </div>
+
+  <div class="search-results hidden">
+    <ul class="search-list"></ul>
+  </div>
+
+  <div class="types-list">
+    <ul>
+  
+  <li class=" " data-id="money/Fiber" data-name="fiber">
+      <a href="../Fiber.html">Fiber</a>
+      
+    </li>
+  
+  <li class="parent open current" data-id="money/Money" data-name="money">
+      <a href="../Money.html">Money</a>
+      
+        <ul>
+  
+  <li class=" " data-id="money/Money/AggregateError" data-name="money::aggregateerror">
+      <a href="../Money/AggregateError.html">AggregateError</a>
+      
+    </li>
+  
+  <li class=" " data-id="money/Money/Allocate" data-name="money::allocate">
+      <a href="../Money/Allocate.html">Allocate</a>
+      
+    </li>
+  
+  <li class=" " data-id="money/Money/Arithmetic" data-name="money::arithmetic">
+      <a href="../Money/Arithmetic.html">Arithmetic</a>
+      
+    </li>
+  
+  <li class=" " data-id="money/Money/Casting" data-name="money::casting">
+      <a href="../Money/Casting.html">Casting</a>
+      
+    </li>
+  
+  <li class=" " data-id="money/Money/Constructors" data-name="money::constructors">
+      <a href="../Money/Constructors.html">Constructors</a>
+      
+    </li>
+  
+  <li class=" " data-id="money/Money/Context" data-name="money::context">
+      <a href="../Money/Context.html">Context</a>
+      
+    </li>
+  
+  <li class="parent " data-id="money/Money/Currency" data-name="money::currency">
+      <a href="../Money/Currency.html">Currency</a>
+      
+        <ul>
+  
+  <li class=" " data-id="money/Money/Currency/Converter" data-name="money::currency::converter">
+      <a href="../Money/Currency/Converter.html">Converter</a>
+      
+    </li>
+  
+  <li class=" " data-id="money/Money/Currency/Enumeration" data-name="money::currency::enumeration">
+      <a href="../Money/Currency/Enumeration.html">Enumeration</a>
+      
+    </li>
+  
+  <li class="parent " data-id="money/Money/Currency/Exchange" data-name="money::currency::exchange">
+      <a href="../Money/Currency/Exchange.html">Exchange</a>
+      
+        <ul>
+  
+  <li class=" " data-id="money/Money/Currency/Exchange/SingleCurrency" data-name="money::currency::exchange::singlecurrency">
+      <a href="../Money/Currency/Exchange/SingleCurrency.html">SingleCurrency</a>
+      
+    </li>
+  
+</ul>
+
+      
+    </li>
+  
+  <li class=" " data-id="money/Money/Currency/Loader" data-name="money::currency::loader">
+      <a href="../Money/Currency/Loader.html">Loader</a>
+      
+    </li>
+  
+  <li class=" " data-id="money/Money/Currency/NotFoundError" data-name="money::currency::notfounderror">
+      <a href="../Money/Currency/NotFoundError.html">NotFoundError</a>
+      
+    </li>
+  
+  <li class=" " data-id="money/Money/Currency/Rate" data-name="money::currency::rate">
+      <a href="../Money/Currency/Rate.html">Rate</a>
+      
+    </li>
+  
+  <li class="parent " data-id="money/Money/Currency/RateProvider" data-name="money::currency::rateprovider">
+      <a href="../Money/Currency/RateProvider.html">RateProvider</a>
+      
+        <ul>
+  
+  <li class=" " data-id="money/Money/Currency/RateProvider/AbstractAPI" data-name="money::currency::rateprovider::abstractapi">
+      <a href="../Money/Currency/RateProvider/AbstractAPI.html">AbstractAPI</a>
+      
+    </li>
+  
+  <li class=" " data-id="money/Money/Currency/RateProvider/Coinlayer" data-name="money::currency::rateprovider::coinlayer">
+      <a href="../Money/Currency/RateProvider/Coinlayer.html">Coinlayer</a>
+      
+    </li>
+  
+  <li class=" " data-id="money/Money/Currency/RateProvider/Compound" data-name="money::currency::rateprovider::compound">
+      <a href="../Money/Currency/RateProvider/Compound.html">Compound</a>
+      
+    </li>
+  
+  <li class=" " data-id="money/Money/Currency/RateProvider/Converter" data-name="money::currency::rateprovider::converter">
+      <a href="../Money/Currency/RateProvider/Converter.html">Converter</a>
+      
+    </li>
+  
+  <li class=" " data-id="money/Money/Currency/RateProvider/CurrencyAPI" data-name="money::currency::rateprovider::currencyapi">
+      <a href="../Money/Currency/RateProvider/CurrencyAPI.html">CurrencyAPI</a>
+      
+    </li>
+  
+  <li class=" " data-id="money/Money/Currency/RateProvider/CurrencyBeacon" data-name="money::currency::rateprovider::currencybeacon">
+      <a href="../Money/Currency/RateProvider/CurrencyBeacon.html">CurrencyBeacon</a>
+      
+    </li>
+  
+  <li class=" " data-id="money/Money/Currency/RateProvider/CurrencyLayer" data-name="money::currency::rateprovider::currencylayer">
+      <a href="../Money/Currency/RateProvider/CurrencyLayer.html">CurrencyLayer</a>
+      
+    </li>
+  
+  <li class=" " data-id="money/Money/Currency/RateProvider/ECB" data-name="money::currency::rateprovider::ecb">
+      <a href="../Money/Currency/RateProvider/ECB.html">ECB</a>
+      
+    </li>
+  
+  <li class=" " data-id="money/Money/Currency/RateProvider/Error" data-name="money::currency::rateprovider::error">
+      <a href="../Money/Currency/RateProvider/Error.html">Error</a>
+      
+    </li>
+  
+  <li class=" " data-id="money/Money/Currency/RateProvider/ExchangeRateAPI" data-name="money::currency::rateprovider::exchangerateapi">
+      <a href="../Money/Currency/RateProvider/ExchangeRateAPI.html">ExchangeRateAPI</a>
+      
+    </li>
+  
+  <li class=" " data-id="money/Money/Currency/RateProvider/Fixer" data-name="money::currency::rateprovider::fixer">
+      <a href="../Money/Currency/RateProvider/Fixer.html">Fixer</a>
+      
+    </li>
+  
+  <li class=" " data-id="money/Money/Currency/RateProvider/FloatRates" data-name="money::currency::rateprovider::floatrates">
+      <a href="../Money/Currency/RateProvider/FloatRates.html">FloatRates</a>
+      
+    </li>
+  
+  <li class=" " data-id="money/Money/Currency/RateProvider/FreecurrencyAPI" data-name="money::currency::rateprovider::freecurrencyapi">
+      <a href="../Money/Currency/RateProvider/FreecurrencyAPI.html">FreecurrencyAPI</a>
+      
+    </li>
+  
+  <li class=" " data-id="money/Money/Currency/RateProvider/FXFeed" data-name="money::currency::rateprovider::fxfeed">
+      <a href="../Money/Currency/RateProvider/FXFeed.html">FXFeed</a>
+      
+    </li>
+  
+  <li class=" " data-id="money/Money/Currency/RateProvider/FXRatesAPI" data-name="money::currency::rateprovider::fxratesapi">
+      <a href="../Money/Currency/RateProvider/FXRatesAPI.html">FXRatesAPI</a>
+      
+    </li>
+  
+  <li class=" " data-id="money/Money/Currency/RateProvider/HTTP" data-name="money::currency::rateprovider::http">
+      <a href="../Money/Currency/RateProvider/HTTP.html">HTTP</a>
+      
+    </li>
+  
+  <li class=" " data-id="money/Money/Currency/RateProvider/MetalpriceAPI" data-name="money::currency::rateprovider::metalpriceapi">
+      <a href="../Money/Currency/RateProvider/MetalpriceAPI.html">MetalpriceAPI</a>
+      
+    </li>
+  
+  <li class=" " data-id="money/Money/Currency/RateProvider/MoneyMorph" data-name="money::currency::rateprovider::moneymorph">
+      <a href="../Money/Currency/RateProvider/MoneyMorph.html">MoneyMorph</a>
+      
+    </li>
+  
+  <li class=" " data-id="money/Money/Currency/RateProvider/NotFoundError" data-name="money::currency::rateprovider::notfounderror">
+      <a href="../Money/Currency/RateProvider/NotFoundError.html">NotFoundError</a>
+      
+    </li>
+  
+  <li class=" " data-id="money/Money/Currency/RateProvider/Null" data-name="money::currency::rateprovider::null">
+      <a href="../Money/Currency/RateProvider/Null.html">Null</a>
+      
+    </li>
+  
+  <li class=" " data-id="money/Money/Currency/RateProvider/OpenExchangeRates" data-name="money::currency::rateprovider::openexchangerates">
+      <a href="../Money/Currency/RateProvider/OpenExchangeRates.html">OpenExchangeRates</a>
+      
+    </li>
+  
+  <li class=" " data-id="money/Money/Currency/RateProvider/RequestError" data-name="money::currency::rateprovider::requesterror">
+      <a href="../Money/Currency/RateProvider/RequestError.html">RequestError</a>
+      
+    </li>
+  
+  <li class=" " data-id="money/Money/Currency/RateProvider/RequiredOptionError" data-name="money::currency::rateprovider::requiredoptionerror">
+      <a href="../Money/Currency/RateProvider/RequiredOptionError.html">RequiredOptionError</a>
+      
+    </li>
+  
+  <li class=" " data-id="money/Money/Currency/RateProvider/ResponseError" data-name="money::currency::rateprovider::responseerror">
+      <a href="../Money/Currency/RateProvider/ResponseError.html">ResponseError</a>
+      
+    </li>
+  
+  <li class=" " data-id="money/Money/Currency/RateProvider/UniRateAPI" data-name="money::currency::rateprovider::unirateapi">
+      <a href="../Money/Currency/RateProvider/UniRateAPI.html">UniRateAPI</a>
+      
+    </li>
+  
+</ul>
+
+      
+    </li>
+  
+  <li class="parent " data-id="money/Money/Currency/RateStore" data-name="money::currency::ratestore">
+      <a href="../Money/Currency/RateStore.html">RateStore</a>
+      
+        <ul>
+  
+  <li class=" " data-id="money/Money/Currency/RateStore/Converter" data-name="money::currency::ratestore::converter">
+      <a href="../Money/Currency/RateStore/Converter.html">Converter</a>
+      
+    </li>
+  
+  <li class=" " data-id="money/Money/Currency/RateStore/File" data-name="money::currency::ratestore::file">
+      <a href="../Money/Currency/RateStore/File.html">File</a>
+      
+    </li>
+  
+  <li class=" " data-id="money/Money/Currency/RateStore/Memory" data-name="money::currency::ratestore::memory">
+      <a href="../Money/Currency/RateStore/Memory.html">Memory</a>
+      
+    </li>
+  
+  <li class=" " data-id="money/Money/Currency/RateStore/NotFoundError" data-name="money::currency::ratestore::notfounderror">
+      <a href="../Money/Currency/RateStore/NotFoundError.html">NotFoundError</a>
+      
+    </li>
+  
+</ul>
+
+      
+    </li>
+  
+  <li class=" " data-id="money/Money/Currency/Type" data-name="money::currency::type">
+      <a href="../Money/Currency/Type.html">Type</a>
+      
+    </li>
+  
+  <li class=" " data-id="money/Money/Currency/Validation" data-name="money::currency::validation">
+      <a href="../Money/Currency/Validation.html">Validation</a>
+      
+    </li>
+  
+</ul>
+
+      
+    </li>
+  
+  <li class=" " data-id="money/Money/DifferentCurrencyError" data-name="money::differentcurrencyerror">
+      <a href="../Money/DifferentCurrencyError.html">DifferentCurrencyError</a>
+      
+    </li>
+  
+  <li class=" " data-id="money/Money/Error" data-name="money::error">
+      <a href="../Money/Error.html">Error</a>
+      
+    </li>
+  
+  <li class=" " data-id="money/Money/Exchange" data-name="money::exchange">
+      <a href="../Money/Exchange.html">Exchange</a>
+      
+    </li>
+  
+  <li class=" current" data-id="money/Money/Formatting" data-name="money::formatting">
+      <a href="../Money/Formatting.html">Formatting</a>
+      
+    </li>
+  
+  <li class="parent " data-id="money/Money/Parse" data-name="money::parse">
+      <a href="../Money/Parse.html">Parse</a>
+      
+        <ul>
+  
+  <li class=" " data-id="money/Money/Parse/Error" data-name="money::parse::error">
+      <a href="../Money/Parse/Error.html">Error</a>
+      
+    </li>
+  
+</ul>
+
+      
+    </li>
+  
+  <li class="parent " data-id="money/Money/Registry" data-name="money::registry">
+      <a href="../Money/Registry.html">Registry</a>
+      
+        <ul>
+  
+  <li class="parent " data-id="money/Money/Registry/Converter" data-name="money::registry::converter">
+      <a href="../Money/Registry/Converter.html">Converter</a>
+      
+        <ul>
+  
+  <li class=" " data-id="money/Money/Registry/Converter/JSON" data-name="money::registry::converter::json(v)">
+      <a href="../Money/Registry/Converter/JSON.html">JSON</a>
+      
+    </li>
+  
+  <li class=" " data-id="money/Money/Registry/Converter/YAML" data-name="money::registry::converter::yaml(v)">
+      <a href="../Money/Registry/Converter/YAML.html">YAML</a>
+      
+    </li>
+  
+</ul>
+
+      
+    </li>
+  
+  <li class=" " data-id="money/Money/Registry/NotFoundError" data-name="money::registry::notfounderror">
+      <a href="../Money/Registry/NotFoundError.html">NotFoundError</a>
+      
+    </li>
+  
+</ul>
+
+      
+    </li>
+  
+  <li class=" " data-id="money/Money/Rounding" data-name="money::rounding">
+      <a href="../Money/Rounding.html">Rounding</a>
+      
+    </li>
+  
+  <li class=" " data-id="money/Money/UndefinedCurrencyError" data-name="money::undefinedcurrencyerror">
+      <a href="../Money/UndefinedCurrencyError.html">UndefinedCurrencyError</a>
+      
+    </li>
+  
+  <li class=" " data-id="money/Money/UndefinedSmallestDenominationError" data-name="money::undefinedsmallestdenominationerror">
+      <a href="../Money/UndefinedSmallestDenominationError.html">UndefinedSmallestDenominationError</a>
+      
+    </li>
+  
+  <li class=" " data-id="money/Money/UnknownRateError" data-name="money::unknownrateerror">
+      <a href="../Money/UnknownRateError.html">UnknownRateError</a>
+      
+    </li>
+  
+</ul>
+
+      
+    </li>
+  
+  <li class=" " data-id="money/Number" data-name="number">
+      <a href="../Number.html">Number</a>
+      
+    </li>
+  
+  <li class=" " data-id="money/String" data-name="string">
+      <a href="../String.html">String</a>
+      
+    </li>
+  
+</ul>
+
+  </div>
+</div>
+
+
+<div class="main-content">
+<h1 class="type-name">
+
+  <span class="kind">
+    module
+  </span> Money::<wbr>Formatting
+
+</h1>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+  <h2>
+    <a id="direct-including-types" class="anchor" href="#direct-including-types">
+  <svg class="octicon-link" aria-hidden="true">
+    <use href="#octicon-link"/>
+  </svg>
+</a>
+    Direct including types
+  </h2>
+  <ul class="other-types-list">
+    
+      <li class="other-type"><a href="../Money.html">Money</a></li>
+    
+  </ul>
+
+
+
+
+  <h2>
+    <a id="defined-in" class="anchor" href="#defined-in">
+  <svg class="octicon-link" aria-hidden="true">
+    <use href="#octicon-link"/>
+  </svg>
+</a>
+    Defined in:
+  </h2>
+  
+    
+      <a href="https://github.com/storm-smith-lab3487nm/money/blob/d2bc980/src/money/money/formatting.cr#L4" target="_blank">
+        money/money/formatting.cr
+      </a>
+    
+    <br/>
+  
+
+
+
+
+
+  
+
+  
+
+  
+
+  
+  <h2>
+    <a id="instance-method-summary" class="anchor" href="#instance-method-summary">
+  <svg class="octicon-link" aria-hidden="true">
+    <use href="#octicon-link"/>
+  </svg>
+</a>
+    Instance Method Summary
+  </h2>
+  <ul class="list-summary">
+    
+      <li class="entry-summary">
+        <a href="#format%28format%3AString%7CNil%3Dnil%2C%2A%2Cdisplay_free%3AString%7CNil%3Dnil%2Csign_positive%3ABool%3Dfalse%2Chtml%3ABool%3Dfalse%2Cno_cents%3ABool%3Dfalse%2Cno_cents_if_whole%3ABool%3Dfalse%2Cdrop_trailing_zeros%3ABool%3Dfalse%2Cdisambiguate%3ABool%3Dfalse%2Csymbol%3AString%7CChar%7CBool%7CNil%3Dtrue%2Cdecimal_mark%3AString%7CChar%7CBool%7CNil%3Dtrue%2Cthousands_separator%3AString%7CChar%7CBool%7CNil%3Dtrue%29%3AString-instance-method" class="signature"><strong>#format</strong>(format : String | Nil = <span class="n">nil</span>, *, display_free : String | Nil = <span class="n">nil</span>, sign_positive : Bool = <span class="n">false</span>, html : Bool = <span class="n">false</span>, no_cents : Bool = <span class="n">false</span>, no_cents_if_whole : Bool = <span class="n">false</span>, drop_trailing_zeros : Bool = <span class="n">false</span>, disambiguate : Bool = <span class="n">false</span>, symbol : String | Char | Bool | Nil = <span class="n">true</span>, decimal_mark : String | Char | Bool | Nil = <span class="n">true</span>, thousands_separator : String | Char | Bool | Nil = <span class="n">true</span>) : String</a>
+        
+          <div class="summary"><p>Creates a formatted price string according to several rules.</p></div>
+        
+      </li>
+    
+      <li class="entry-summary">
+        <a href="#to_s%28io%3AIO%29%3ANil-instance-method" class="signature"><strong>#to_s</strong>(io : IO) : Nil</a>
+        
+          <div class="summary"><p>Returns an unambiguous string representation of <code>self</code>.</p></div>
+        
+      </li>
+    
+  </ul>
+
+
+
+  <div class="methods-inherited">
+    
+  </div>
+
+  
+
+  
+
+  
+
+  
+  <h2>
+    <a id="instance-method-detail" class="anchor" href="#instance-method-detail">
+  <svg class="octicon-link" aria-hidden="true">
+    <use href="#octicon-link"/>
+  </svg>
+</a>
+    Instance Method Detail
+  </h2>
+  
+    <div class="entry-detail" id="format(format:String|Nil=nil,*,display_free:String|Nil=nil,sign_positive:Bool=false,html:Bool=false,no_cents:Bool=false,no_cents_if_whole:Bool=false,drop_trailing_zeros:Bool=false,disambiguate:Bool=false,symbol:String|Char|Bool|Nil=true,decimal_mark:String|Char|Bool|Nil=true,thousands_separator:String|Char|Bool|Nil=true):String-instance-method">
+      <div class="signature">
+        
+        def <strong>format</strong>(format : <a href="../String.html">String</a> | Nil = <span class="n">nil</span>, *, display_free : <a href="../String.html">String</a> | Nil = <span class="n">nil</span>, sign_positive : Bool = <span class="n">false</span>, html : Bool = <span class="n">false</span>, no_cents : Bool = <span class="n">false</span>, no_cents_if_whole : Bool = <span class="n">false</span>, drop_trailing_zeros : Bool = <span class="n">false</span>, disambiguate : Bool = <span class="n">false</span>, symbol : <a href="../String.html">String</a> | Char | Bool | Nil = <span class="n">true</span>, decimal_mark : <a href="../String.html">String</a> | Char | Bool | Nil = <span class="n">true</span>, thousands_separator : <a href="../String.html">String</a> | Char | Bool | Nil = <span class="n">true</span>) : <a href="../String.html">String</a>
+
+        <a class="method-permalink" href="#format%28format%3AString%7CNil%3Dnil%2C%2A%2Cdisplay_free%3AString%7CNil%3Dnil%2Csign_positive%3ABool%3Dfalse%2Chtml%3ABool%3Dfalse%2Cno_cents%3ABool%3Dfalse%2Cno_cents_if_whole%3ABool%3Dfalse%2Cdrop_trailing_zeros%3ABool%3Dfalse%2Cdisambiguate%3ABool%3Dfalse%2Csymbol%3AString%7CChar%7CBool%7CNil%3Dtrue%2Cdecimal_mark%3AString%7CChar%7CBool%7CNil%3Dtrue%2Cthousands_separator%3AString%7CChar%7CBool%7CNil%3Dtrue%29%3AString-instance-method">#</a>
+      </div>
+      
+        <div class="doc">
+          
+          <p>Creates a formatted price string according to several rules.</p>
+<h3><a id="format" class="anchor" href="#format">
+  <svg class="octicon-link" aria-hidden="true">
+    <use href="#octicon-link"/>
+  </svg>
+</a><code>:format</code></h3>
+<p>The format string to use for the resulting string.</p>
+<pre><code class="language-crystal"><span class="t">Money</span>.us_dollar(<span class="n">-1_23</span>).format(<span class="s">&quot;%{sign}%{symbol}%{amount}&quot;</span>)    <span class="c"># =&gt; &quot;-$1.23&quot;</span>
+<span class="t">Money</span>.us_dollar(<span class="n">-1_23</span>).format(<span class="s">&quot;%{sign}%{amount} %{currency}&quot;</span>) <span class="c"># =&gt; &quot;-1.23 USD&quot;</span></code></pre>
+<p>You can also use it to pass the HTML template string in combination
+with <code>:html</code> option.</p>
+<pre><code class="language-crystal"><span class="t">Money</span>.us_dollar(<span class="n">-1_23</span>).format <span class="s">&lt;&lt;-HTML</span>, html: <span class="n">true</span>
+<span class="s">  &lt;span class=&quot;money&quot;&gt;
+    &lt;span class=&quot;sign&quot;&gt;%{sign}&lt;/span&gt;
+    &lt;span class=&quot;amount&quot;&gt;%{amount}&lt;/span&gt;
+    &lt;span class=&quot;currency&quot;&gt;%{currency}&lt;/span&gt;
+  &lt;/span&gt;
+  HTML</span></code></pre>
+<h3><a id="display-free" class="anchor" href="#display-free">
+  <svg class="octicon-link" aria-hidden="true">
+    <use href="#octicon-link"/>
+  </svg>
+</a><code>:display_free</code></h3>
+<p>Whether a zero amount of money should be formatted as the supplied string.</p>
+<pre><code class="language-crystal"><span class="t">Money</span>.us_dollar(<span class="n">0</span>).format(display_free: <span class="s">&quot;gratis&quot;</span>) <span class="c"># =&gt; &quot;gratis&quot;</span>
+<span class="t">Money</span>.us_dollar(<span class="n">0</span>).format                         <span class="c"># =&gt; &quot;$0.00&quot;</span></code></pre>
+<h3><a id="sign-positive" class="anchor" href="#sign-positive">
+  <svg class="octicon-link" aria-hidden="true">
+    <use href="#octicon-link"/>
+  </svg>
+</a><code>:sign_positive</code></h3>
+<p>Whether positive numbers should be signed, too.</p>
+<pre><code class="language-crystal"><span class="t">Money</span>.new(<span class="n">1_00</span>, <span class="s">&quot;GBP&quot;</span>).format(sign_positive: <span class="n">true</span>) <span class="c"># =&gt; &quot;+£1.00&quot;</span>
+<span class="t">Money</span>.new(<span class="n">1_00</span>, <span class="s">&quot;GBP&quot;</span>).format                      <span class="c"># =&gt; &quot;£1.00&quot;</span></code></pre>
+<h3><a id="no-cents" class="anchor" href="#no-cents">
+  <svg class="octicon-link" aria-hidden="true">
+    <use href="#octicon-link"/>
+  </svg>
+</a><code>:no_cents</code></h3>
+<p>Whether cents should be omitted.</p>
+<pre><code class="language-crystal"><span class="t">Money</span>.us_dollar(<span class="n">1_00</span>).format(no_cents: <span class="n">true</span>) <span class="c"># =&gt; &quot;$1&quot;</span>
+<span class="t">Money</span>.us_dollar(<span class="n">5_99</span>).format(no_cents: <span class="n">true</span>) <span class="c"># =&gt; &quot;$5&quot;</span></code></pre>
+<h3><a id="no-cents-if-whole" class="anchor" href="#no-cents-if-whole">
+  <svg class="octicon-link" aria-hidden="true">
+    <use href="#octicon-link"/>
+  </svg>
+</a><code>:no_cents_if_whole</code></h3>
+<p>Whether cents should be omitted if the cent value is zero.</p>
+<pre><code class="language-crystal"><span class="t">Money</span>.us_dollar(<span class="n">100_00</span>).format(no_cents_if_whole: <span class="n">true</span>) <span class="c"># =&gt; &quot;$100&quot;</span>
+<span class="t">Money</span>.us_dollar(<span class="n">100_34</span>).format(no_cents_if_whole: <span class="n">true</span>) <span class="c"># =&gt; &quot;$100.34&quot;</span></code></pre>
+<h3><a id="drop-trailing-zeros" class="anchor" href="#drop-trailing-zeros">
+  <svg class="octicon-link" aria-hidden="true">
+    <use href="#octicon-link"/>
+  </svg>
+</a><code>:drop_trailing_zeros</code></h3>
+<p>Whether trailing zeros should be omitted.</p>
+<pre><code class="language-crystal"><span class="t">Money</span>.new(<span class="n">89000</span>, <span class="s">&quot;BTC&quot;</span>).format(drop_trailing_zeros: <span class="n">true</span>) <span class="c"># =&gt; ฿0.00089</span>
+<span class="t">Money</span>.new(<span class="n">1_10</span>, <span class="s">&quot;USD&quot;</span>).format(drop_trailing_zeros: <span class="n">true</span>)  <span class="c"># =&gt; $1.1</span></code></pre>
+<h3><a id="symbol" class="anchor" href="#symbol">
+  <svg class="octicon-link" aria-hidden="true">
+    <use href="#octicon-link"/>
+  </svg>
+</a><code>:symbol</code></h3>
+<p>Specifies the currency symbol to be used.</p>
+<pre><code class="language-crystal"><span class="t">Money</span>.new(<span class="n">1_00</span>, <span class="s">&quot;USD&quot;</span>) <span class="c"># =&gt; &quot;$1.00&quot;</span>
+<span class="t">Money</span>.new(<span class="n">1_00</span>, <span class="s">&quot;GBP&quot;</span>) <span class="c"># =&gt; &quot;£1.00&quot;</span>
+<span class="t">Money</span>.new(<span class="n">1_00</span>, <span class="s">&quot;EUR&quot;</span>) <span class="c"># =&gt; &quot;€1.00&quot;</span>
+
+<span class="c"># Same thing.</span>
+<span class="t">Money</span>.new(<span class="n">1_00</span>, <span class="s">&quot;USD&quot;</span>).format(symbol: <span class="n">true</span>) <span class="c"># =&gt; &quot;$1.00&quot;</span>
+<span class="t">Money</span>.new(<span class="n">1_00</span>, <span class="s">&quot;GBP&quot;</span>).format(symbol: <span class="n">true</span>) <span class="c"># =&gt; &quot;£1.00&quot;</span>
+<span class="t">Money</span>.new(<span class="n">1_00</span>, <span class="s">&quot;EUR&quot;</span>).format(symbol: <span class="n">true</span>) <span class="c"># =&gt; &quot;€1.00&quot;</span>
+
+<span class="c"># You can pass `false`, `nil` or an empty string to disable prepending a money symbol.</span>
+<span class="t">Money</span>.new(<span class="n">1_00</span>, <span class="s">&quot;USD&quot;</span>).format(symbol: <span class="n">false</span>) <span class="c"># =&gt; &quot;1.00&quot;</span>
+<span class="t">Money</span>.new(<span class="n">1_00</span>, <span class="s">&quot;USD&quot;</span>).format(symbol: <span class="n">nil</span>)   <span class="c"># =&gt; &quot;1.00&quot;</span>
+<span class="t">Money</span>.new(<span class="n">1_00</span>, <span class="s">&quot;EUR&quot;</span>).format(symbol: <span class="s">&quot;&quot;</span>)    <span class="c"># =&gt; &quot;1.00&quot;</span>
+
+<span class="c"># If the symbol for the given currency isn&#39;t known, then it will default</span>
+<span class="c"># to &quot;¤&quot; as symbol.</span>
+<span class="t">Money</span>.new(<span class="n">1_00</span>, <span class="s">&quot;XBC&quot;</span>).format(symbol: <span class="n">true</span>) <span class="c"># =&gt; &quot;1.00 ¤&quot;</span>
+
+<span class="c"># You can specify a string as value to enforce using a particular symbol.</span>
+<span class="t">Money</span>.new(<span class="n">1_00</span>, <span class="s">&quot;XBC&quot;</span>).format(symbol: <span class="s">&quot;ƒ&quot;</span>) <span class="c"># =&gt; &quot;1.00 ƒ&quot;</span></code></pre>
+<h3><a id="disambiguate" class="anchor" href="#disambiguate">
+  <svg class="octicon-link" aria-hidden="true">
+    <use href="#octicon-link"/>
+  </svg>
+</a><code>:disambiguate</code></h3>
+<p>Prevents the result from being ambiguous due to equal symbols for different currencies.
+Uses the <code><a href="../Money/Currency.html#disambiguate_symbol%3AString%7CNil-instance-method">Currency#disambiguate_symbol</a></code>.</p>
+<pre><code class="language-crystal"><span class="t">Money</span>.new(<span class="n">100_00</span>, <span class="s">&quot;USD&quot;</span>).format(disambiguate: <span class="n">false</span>) <span class="c"># =&gt; &quot;$100.00&quot;</span>
+<span class="t">Money</span>.new(<span class="n">100_00</span>, <span class="s">&quot;CAD&quot;</span>).format(disambiguate: <span class="n">false</span>) <span class="c"># =&gt; &quot;$100.00&quot;</span>
+<span class="t">Money</span>.new(<span class="n">100_00</span>, <span class="s">&quot;USD&quot;</span>).format(disambiguate: <span class="n">true</span>)  <span class="c"># =&gt; &quot;US$100.00&quot;</span>
+<span class="t">Money</span>.new(<span class="n">100_00</span>, <span class="s">&quot;CAD&quot;</span>).format(disambiguate: <span class="n">true</span>)  <span class="c"># =&gt; &quot;C$100.00&quot;</span></code></pre>
+<h3><a id="decimal-mark" class="anchor" href="#decimal-mark">
+  <svg class="octicon-link" aria-hidden="true">
+    <use href="#octicon-link"/>
+  </svg>
+</a><code>:decimal_mark</code></h3>
+<p>Decimal mark to use between the whole and fractional parts of the number.</p>
+<pre><code class="language-crystal"><span class="c"># If `false`, `nil` or empty value is specified, no separator is used.</span>
+<span class="t">Money</span>.new(<span class="n">1_00</span>, <span class="s">&quot;USD&quot;</span>).format(decimal_mark: <span class="n">false</span>) <span class="c"># =&gt; &quot;$100&quot;</span>
+<span class="t">Money</span>.new(<span class="n">1_00</span>, <span class="s">&quot;USD&quot;</span>).format(decimal_mark: <span class="n">nil</span>)   <span class="c"># =&gt; &quot;$100&quot;</span>
+<span class="t">Money</span>.new(<span class="n">1_00</span>, <span class="s">&quot;USD&quot;</span>).format(decimal_mark: <span class="s">&quot;&quot;</span>)    <span class="c"># =&gt; &quot;$100&quot;</span>
+
+<span class="c"># If a string is specified, it&#39;s value is used.</span>
+<span class="t">Money</span>.new(<span class="n">1_00</span>, <span class="s">&quot;USD&quot;</span>).format(decimal_mark: <span class="s">&quot;,&quot;</span>) <span class="c"># =&gt; &quot;$1,00&quot;</span>
+
+<span class="c"># If the separator for a given currency isn&#39;t known, then it will default to &quot;.&quot;.</span>
+<span class="t">Money</span>.new(<span class="n">1_00</span>, <span class="s">&quot;FOO&quot;</span>).format <span class="c"># =&gt; &quot;$1.00&quot;</span></code></pre>
+<h3><a id="thousands-separator" class="anchor" href="#thousands-separator">
+  <svg class="octicon-link" aria-hidden="true">
+    <use href="#octicon-link"/>
+  </svg>
+</a><code>:thousands_separator</code></h3>
+<p>Thousands separator to use between groups of three digits.</p>
+<pre><code class="language-crystal"><span class="c"># If `false`, `nil` or empty value is specified, no delimiter is used.</span>
+<span class="t">Money</span>.new(<span class="n">1_000_00</span>, <span class="s">&quot;USD&quot;</span>).format(thousands_separator: <span class="n">false</span>) <span class="c"># =&gt; &quot;$1000.00&quot;</span>
+<span class="t">Money</span>.new(<span class="n">1_000_00</span>, <span class="s">&quot;USD&quot;</span>).format(thousands_separator: <span class="n">nil</span>)   <span class="c"># =&gt; &quot;$1000.00&quot;</span>
+<span class="t">Money</span>.new(<span class="n">1_000_00</span>, <span class="s">&quot;USD&quot;</span>).format(thousands_separator: <span class="s">&quot;&quot;</span>)    <span class="c"># =&gt; &quot;$1000.00&quot;</span>
+
+<span class="c"># If a string is specified, it&#39;s value is used.</span>
+<span class="t">Money</span>.new(<span class="n">1_000_00</span>, <span class="s">&quot;USD&quot;</span>).format(thousands_separator: <span class="s">&quot;.&quot;</span>) <span class="c"># =&gt; &quot;$1.000.00&quot;</span>
+
+<span class="c"># If the delimiter for a given currency isn&#39;t known, then it will default to &quot;,&quot;.</span>
+<span class="t">Money</span>.new(<span class="n">1_000_00</span>, <span class="s">&quot;FOO&quot;</span>).format <span class="c"># =&gt; &quot;$1,000.00&quot;</span></code></pre>
+<h3><a id="html" class="anchor" href="#html">
+  <svg class="octicon-link" aria-hidden="true">
+    <use href="#octicon-link"/>
+  </svg>
+</a><code>:html</code></h3>
+<p>Whether the currency symbol and amount should be HTML-formatted.</p>
+<pre><code class="language-crystal"><span class="t">Money</span>.new(<span class="n">100_000_00</span>, <span class="s">&quot;CHF&quot;</span>).format(html: <span class="n">true</span>) <span class="o">=&gt;</span> <span class="s">&quot;CHF100&amp;#39;000.00&quot;</span></code></pre>
+        </div>
+      
+      <br/>
+      <div>
+        
+          [<a href="https://github.com/storm-smith-lab3487nm/money/blob/d2bc980/src/money/money/formatting.cr#L154" target="_blank">View source</a>]
+        
+      </div>
+    </div>
+  
+    <div class="entry-detail" id="to_s(io:IO):Nil-instance-method">
+      <div class="signature">
+        
+        def <strong>to_s</strong>(io : IO) : Nil
+
+        <a class="method-permalink" href="#to_s%28io%3AIO%29%3ANil-instance-method">#</a>
+      </div>
+      
+        <div class="doc">
+          
+          <p>Returns an unambiguous string representation of <code>self</code>.
+Suitable for serialization.</p>
+<pre><code class="language-crystal"><span class="t">Money</span>.new(<span class="n">1_000_10</span>, <span class="s">&quot;USD&quot;</span>).to_s <span class="c"># =&gt; &quot;1000.10 USD&quot;</span>
+<span class="t">Money</span>.new(<span class="n">1_000_00</span>, <span class="s">&quot;USD&quot;</span>).to_s <span class="c"># =&gt; &quot;1000 USD&quot;</span></code></pre>
+<p>See also <code><a href="../Money/Formatting.html#format%28format%3AString%7CNil%3Dnil%2C%2A%2Cdisplay_free%3AString%7CNil%3Dnil%2Csign_positive%3ABool%3Dfalse%2Chtml%3ABool%3Dfalse%2Cno_cents%3ABool%3Dfalse%2Cno_cents_if_whole%3ABool%3Dfalse%2Cdrop_trailing_zeros%3ABool%3Dfalse%2Cdisambiguate%3ABool%3Dfalse%2Csymbol%3AString%7CChar%7CBool%7CNil%3Dtrue%2Cdecimal_mark%3AString%7CChar%7CBool%7CNil%3Dtrue%2Cthousands_separator%3AString%7CChar%7CBool%7CNil%3Dtrue%29%3AString-instance-method">#format</a></code>.</p>
+        </div>
+      
+      <br/>
+      <div>
+        
+          [<a href="https://github.com/storm-smith-lab3487nm/money/blob/d2bc980/src/money/money/formatting.cr#L278" target="_blank">View source</a>]
+        
+      </div>
+    </div>
+  
+
+
+
+</div>
+
+</body>
+</html>

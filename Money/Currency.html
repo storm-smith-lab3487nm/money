@@ -1,0 +1,1995 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+<meta http-equiv="X-UA-Compatible" content="IE=edge">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="generator" content="Crystal Docs 1.17.1">
+<meta name="crystal_docs.project_version" content="master">
+<meta name="crystal_docs.project_name" content="money">
+
+
+
+<link href="../css/style.css" rel="stylesheet" type="text/css" />
+<script type="text/javascript" src="../js/doc.js"></script>
+
+  <meta name="repository-name" content="money">
+  <title>Money::Currency - money master</title>
+  <script type="text/javascript">
+    CrystalDocs.base_path = "../";
+  </script>
+</head>
+<body>
+
+<svg class="hidden">
+  <symbol id="octicon-link" viewBox="0 0 16 16">
+    <path fill="currentColor" fill-rule="evenodd" d="M4 9h1v1H4c-1.5 0-3-1.69-3-3.5S2.55 3 4 3h4c1.45 0 3 1.69 3 3.5 0 1.41-.91 2.72-2 3.25V8.59c.58-.45 1-1.27 1-2.09C10 5.22 8.98 4 8 4H4c-.98 0-2 1.22-2 2.5S3 9 4 9zm9-3h-1v1h1c1 0 2 1.22 2 2.5S13.98 12 13 12H9c-.98 0-2-1.22-2-2.5 0-.83.42-1.64 1-2.09V6.25c-1.09.53-2 1.84-2 3.25C6 11.31 7.55 13 9 13h4c1.45 0 3-1.69 3-3.5S14.5 6 13 6z"></path>
+  </symbol>
+</svg>
+<input type="checkbox" id="sidebar-btn">
+<label for="sidebar-btn" id="sidebar-btn-label">
+  <svg class="open" xmlns="http://www.w3.org/2000/svg" height="2em" width="2em" viewBox="0 0 512 512"><title>Open Sidebar</title><path fill="currentColor" d="M80 96v64h352V96H80zm0 112v64h352v-64H80zm0 112v64h352v-64H80z"></path></svg>
+  <svg class="close" xmlns="http://www.w3.org/2000/svg" width="2em" height="2em" viewBox="0 0 512 512"><title>Close Sidebar</title><path fill="currentColor" d="m118.6 73.4-45.2 45.2L210.7 256 73.4 393.4l45.2 45.2L256 301.3l137.4 137.3 45.2-45.2L301.3 256l137.3-137.4-45.2-45.2L256 210.7Z"></path></svg>
+</label>
+<div class="sidebar">
+  <div class="sidebar-header">
+    <div class="search-box">
+      <input type="search" class="search-input" placeholder="Search..." spellcheck="false" aria-label="Search">
+    </div>
+
+    <div class="project-summary">
+      <h1 class="project-name">
+        <a href="../index.html">
+          money
+        </a>
+      </h1>
+
+      <span class="project-version">
+        master
+      </span>
+    </div>
+  </div>
+
+  <div class="search-results hidden">
+    <ul class="search-list"></ul>
+  </div>
+
+  <div class="types-list">
+    <ul>
+  
+  <li class=" " data-id="money/Fiber" data-name="fiber">
+      <a href="../Fiber.html">Fiber</a>
+      
+    </li>
+  
+  <li class="parent open current" data-id="money/Money" data-name="money">
+      <a href="../Money.html">Money</a>
+      
+        <ul>
+  
+  <li class=" " data-id="money/Money/AggregateError" data-name="money::aggregateerror">
+      <a href="../Money/AggregateError.html">AggregateError</a>
+      
+    </li>
+  
+  <li class=" " data-id="money/Money/Allocate" data-name="money::allocate">
+      <a href="../Money/Allocate.html">Allocate</a>
+      
+    </li>
+  
+  <li class=" " data-id="money/Money/Arithmetic" data-name="money::arithmetic">
+      <a href="../Money/Arithmetic.html">Arithmetic</a>
+      
+    </li>
+  
+  <li class=" " data-id="money/Money/Casting" data-name="money::casting">
+      <a href="../Money/Casting.html">Casting</a>
+      
+    </li>
+  
+  <li class=" " data-id="money/Money/Constructors" data-name="money::constructors">
+      <a href="../Money/Constructors.html">Constructors</a>
+      
+    </li>
+  
+  <li class=" " data-id="money/Money/Context" data-name="money::context">
+      <a href="../Money/Context.html">Context</a>
+      
+    </li>
+  
+  <li class="parent open current" data-id="money/Money/Currency" data-name="money::currency">
+      <a href="../Money/Currency.html">Currency</a>
+      
+        <ul>
+  
+  <li class=" " data-id="money/Money/Currency/Converter" data-name="money::currency::converter">
+      <a href="../Money/Currency/Converter.html">Converter</a>
+      
+    </li>
+  
+  <li class=" " data-id="money/Money/Currency/Enumeration" data-name="money::currency::enumeration">
+      <a href="../Money/Currency/Enumeration.html">Enumeration</a>
+      
+    </li>
+  
+  <li class="parent " data-id="money/Money/Currency/Exchange" data-name="money::currency::exchange">
+      <a href="../Money/Currency/Exchange.html">Exchange</a>
+      
+        <ul>
+  
+  <li class=" " data-id="money/Money/Currency/Exchange/SingleCurrency" data-name="money::currency::exchange::singlecurrency">
+      <a href="../Money/Currency/Exchange/SingleCurrency.html">SingleCurrency</a>
+      
+    </li>
+  
+</ul>
+
+      
+    </li>
+  
+  <li class=" " data-id="money/Money/Currency/Loader" data-name="money::currency::loader">
+      <a href="../Money/Currency/Loader.html">Loader</a>
+      
+    </li>
+  
+  <li class=" " data-id="money/Money/Currency/NotFoundError" data-name="money::currency::notfounderror">
+      <a href="../Money/Currency/NotFoundError.html">NotFoundError</a>
+      
+    </li>
+  
+  <li class=" " data-id="money/Money/Currency/Rate" data-name="money::currency::rate">
+      <a href="../Money/Currency/Rate.html">Rate</a>
+      
+    </li>
+  
+  <li class="parent " data-id="money/Money/Currency/RateProvider" data-name="money::currency::rateprovider">
+      <a href="../Money/Currency/RateProvider.html">RateProvider</a>
+      
+        <ul>
+  
+  <li class=" " data-id="money/Money/Currency/RateProvider/AbstractAPI" data-name="money::currency::rateprovider::abstractapi">
+      <a href="../Money/Currency/RateProvider/AbstractAPI.html">AbstractAPI</a>
+      
+    </li>
+  
+  <li class=" " data-id="money/Money/Currency/RateProvider/Coinlayer" data-name="money::currency::rateprovider::coinlayer">
+      <a href="../Money/Currency/RateProvider/Coinlayer.html">Coinlayer</a>
+      
+    </li>
+  
+  <li class=" " data-id="money/Money/Currency/RateProvider/Compound" data-name="money::currency::rateprovider::compound">
+      <a href="../Money/Currency/RateProvider/Compound.html">Compound</a>
+      
+    </li>
+  
+  <li class=" " data-id="money/Money/Currency/RateProvider/Converter" data-name="money::currency::rateprovider::converter">
+      <a href="../Money/Currency/RateProvider/Converter.html">Converter</a>
+      
+    </li>
+  
+  <li class=" " data-id="money/Money/Currency/RateProvider/CurrencyAPI" data-name="money::currency::rateprovider::currencyapi">
+      <a href="../Money/Currency/RateProvider/CurrencyAPI.html">CurrencyAPI</a>
+      
+    </li>
+  
+  <li class=" " data-id="money/Money/Currency/RateProvider/CurrencyBeacon" data-name="money::currency::rateprovider::currencybeacon">
+      <a href="../Money/Currency/RateProvider/CurrencyBeacon.html">CurrencyBeacon</a>
+      
+    </li>
+  
+  <li class=" " data-id="money/Money/Currency/RateProvider/CurrencyLayer" data-name="money::currency::rateprovider::currencylayer">
+      <a href="../Money/Currency/RateProvider/CurrencyLayer.html">CurrencyLayer</a>
+      
+    </li>
+  
+  <li class=" " data-id="money/Money/Currency/RateProvider/ECB" data-name="money::currency::rateprovider::ecb">
+      <a href="../Money/Currency/RateProvider/ECB.html">ECB</a>
+      
+    </li>
+  
+  <li class=" " data-id="money/Money/Currency/RateProvider/Error" data-name="money::currency::rateprovider::error">
+      <a href="../Money/Currency/RateProvider/Error.html">Error</a>
+      
+    </li>
+  
+  <li class=" " data-id="money/Money/Currency/RateProvider/ExchangeRateAPI" data-name="money::currency::rateprovider::exchangerateapi">
+      <a href="../Money/Currency/RateProvider/ExchangeRateAPI.html">ExchangeRateAPI</a>
+      
+    </li>
+  
+  <li class=" " data-id="money/Money/Currency/RateProvider/Fixer" data-name="money::currency::rateprovider::fixer">
+      <a href="../Money/Currency/RateProvider/Fixer.html">Fixer</a>
+      
+    </li>
+  
+  <li class=" " data-id="money/Money/Currency/RateProvider/FloatRates" data-name="money::currency::rateprovider::floatrates">
+      <a href="../Money/Currency/RateProvider/FloatRates.html">FloatRates</a>
+      
+    </li>
+  
+  <li class=" " data-id="money/Money/Currency/RateProvider/FreecurrencyAPI" data-name="money::currency::rateprovider::freecurrencyapi">
+      <a href="../Money/Currency/RateProvider/FreecurrencyAPI.html">FreecurrencyAPI</a>
+      
+    </li>
+  
+  <li class=" " data-id="money/Money/Currency/RateProvider/FXFeed" data-name="money::currency::rateprovider::fxfeed">
+      <a href="../Money/Currency/RateProvider/FXFeed.html">FXFeed</a>
+      
+    </li>
+  
+  <li class=" " data-id="money/Money/Currency/RateProvider/FXRatesAPI" data-name="money::currency::rateprovider::fxratesapi">
+      <a href="../Money/Currency/RateProvider/FXRatesAPI.html">FXRatesAPI</a>
+      
+    </li>
+  
+  <li class=" " data-id="money/Money/Currency/RateProvider/HTTP" data-name="money::currency::rateprovider::http">
+      <a href="../Money/Currency/RateProvider/HTTP.html">HTTP</a>
+      
+    </li>
+  
+  <li class=" " data-id="money/Money/Currency/RateProvider/MetalpriceAPI" data-name="money::currency::rateprovider::metalpriceapi">
+      <a href="../Money/Currency/RateProvider/MetalpriceAPI.html">MetalpriceAPI</a>
+      
+    </li>
+  
+  <li class=" " data-id="money/Money/Currency/RateProvider/MoneyMorph" data-name="money::currency::rateprovider::moneymorph">
+      <a href="../Money/Currency/RateProvider/MoneyMorph.html">MoneyMorph</a>
+      
+    </li>
+  
+  <li class=" " data-id="money/Money/Currency/RateProvider/NotFoundError" data-name="money::currency::rateprovider::notfounderror">
+      <a href="../Money/Currency/RateProvider/NotFoundError.html">NotFoundError</a>
+      
+    </li>
+  
+  <li class=" " data-id="money/Money/Currency/RateProvider/Null" data-name="money::currency::rateprovider::null">
+      <a href="../Money/Currency/RateProvider/Null.html">Null</a>
+      
+    </li>
+  
+  <li class=" " data-id="money/Money/Currency/RateProvider/OpenExchangeRates" data-name="money::currency::rateprovider::openexchangerates">
+      <a href="../Money/Currency/RateProvider/OpenExchangeRates.html">OpenExchangeRates</a>
+      
+    </li>
+  
+  <li class=" " data-id="money/Money/Currency/RateProvider/RequestError" data-name="money::currency::rateprovider::requesterror">
+      <a href="../Money/Currency/RateProvider/RequestError.html">RequestError</a>
+      
+    </li>
+  
+  <li class=" " data-id="money/Money/Currency/RateProvider/RequiredOptionError" data-name="money::currency::rateprovider::requiredoptionerror">
+      <a href="../Money/Currency/RateProvider/RequiredOptionError.html">RequiredOptionError</a>
+      
+    </li>
+  
+  <li class=" " data-id="money/Money/Currency/RateProvider/ResponseError" data-name="money::currency::rateprovider::responseerror">
+      <a href="../Money/Currency/RateProvider/ResponseError.html">ResponseError</a>
+      
+    </li>
+  
+  <li class=" " data-id="money/Money/Currency/RateProvider/UniRateAPI" data-name="money::currency::rateprovider::unirateapi">
+      <a href="../Money/Currency/RateProvider/UniRateAPI.html">UniRateAPI</a>
+      
+    </li>
+  
+</ul>
+
+      
+    </li>
+  
+  <li class="parent " data-id="money/Money/Currency/RateStore" data-name="money::currency::ratestore">
+      <a href="../Money/Currency/RateStore.html">RateStore</a>
+      
+        <ul>
+  
+  <li class=" " data-id="money/Money/Currency/RateStore/Converter" data-name="money::currency::ratestore::converter">
+      <a href="../Money/Currency/RateStore/Converter.html">Converter</a>
+      
+    </li>
+  
+  <li class=" " data-id="money/Money/Currency/RateStore/File" data-name="money::currency::ratestore::file">
+      <a href="../Money/Currency/RateStore/File.html">File</a>
+      
+    </li>
+  
+  <li class=" " data-id="money/Money/Currency/RateStore/Memory" data-name="money::currency::ratestore::memory">
+      <a href="../Money/Currency/RateStore/Memory.html">Memory</a>
+      
+    </li>
+  
+  <li class=" " data-id="money/Money/Currency/RateStore/NotFoundError" data-name="money::currency::ratestore::notfounderror">
+      <a href="../Money/Currency/RateStore/NotFoundError.html">NotFoundError</a>
+      
+    </li>
+  
+</ul>
+
+      
+    </li>
+  
+  <li class=" " data-id="money/Money/Currency/Type" data-name="money::currency::type">
+      <a href="../Money/Currency/Type.html">Type</a>
+      
+    </li>
+  
+  <li class=" " data-id="money/Money/Currency/Validation" data-name="money::currency::validation">
+      <a href="../Money/Currency/Validation.html">Validation</a>
+      
+    </li>
+  
+</ul>
+
+      
+    </li>
+  
+  <li class=" " data-id="money/Money/DifferentCurrencyError" data-name="money::differentcurrencyerror">
+      <a href="../Money/DifferentCurrencyError.html">DifferentCurrencyError</a>
+      
+    </li>
+  
+  <li class=" " data-id="money/Money/Error" data-name="money::error">
+      <a href="../Money/Error.html">Error</a>
+      
+    </li>
+  
+  <li class=" " data-id="money/Money/Exchange" data-name="money::exchange">
+      <a href="../Money/Exchange.html">Exchange</a>
+      
+    </li>
+  
+  <li class=" " data-id="money/Money/Formatting" data-name="money::formatting">
+      <a href="../Money/Formatting.html">Formatting</a>
+      
+    </li>
+  
+  <li class="parent " data-id="money/Money/Parse" data-name="money::parse">
+      <a href="../Money/Parse.html">Parse</a>
+      
+        <ul>
+  
+  <li class=" " data-id="money/Money/Parse/Error" data-name="money::parse::error">
+      <a href="../Money/Parse/Error.html">Error</a>
+      
+    </li>
+  
+</ul>
+
+      
+    </li>
+  
+  <li class="parent " data-id="money/Money/Registry" data-name="money::registry">
+      <a href="../Money/Registry.html">Registry</a>
+      
+        <ul>
+  
+  <li class="parent " data-id="money/Money/Registry/Converter" data-name="money::registry::converter">
+      <a href="../Money/Registry/Converter.html">Converter</a>
+      
+        <ul>
+  
+  <li class=" " data-id="money/Money/Registry/Converter/JSON" data-name="money::registry::converter::json(v)">
+      <a href="../Money/Registry/Converter/JSON.html">JSON</a>
+      
+    </li>
+  
+  <li class=" " data-id="money/Money/Registry/Converter/YAML" data-name="money::registry::converter::yaml(v)">
+      <a href="../Money/Registry/Converter/YAML.html">YAML</a>
+      
+    </li>
+  
+</ul>
+
+      
+    </li>
+  
+  <li class=" " data-id="money/Money/Registry/NotFoundError" data-name="money::registry::notfounderror">
+      <a href="../Money/Registry/NotFoundError.html">NotFoundError</a>
+      
+    </li>
+  
+</ul>
+
+      
+    </li>
+  
+  <li class=" " data-id="money/Money/Rounding" data-name="money::rounding">
+      <a href="../Money/Rounding.html">Rounding</a>
+      
+    </li>
+  
+  <li class=" " data-id="money/Money/UndefinedCurrencyError" data-name="money::undefinedcurrencyerror">
+      <a href="../Money/UndefinedCurrencyError.html">UndefinedCurrencyError</a>
+      
+    </li>
+  
+  <li class=" " data-id="money/Money/UndefinedSmallestDenominationError" data-name="money::undefinedsmallestdenominationerror">
+      <a href="../Money/UndefinedSmallestDenominationError.html">UndefinedSmallestDenominationError</a>
+      
+    </li>
+  
+  <li class=" " data-id="money/Money/UnknownRateError" data-name="money::unknownrateerror">
+      <a href="../Money/UnknownRateError.html">UnknownRateError</a>
+      
+    </li>
+  
+</ul>
+
+      
+    </li>
+  
+  <li class=" " data-id="money/Number" data-name="number">
+      <a href="../Number.html">Number</a>
+      
+    </li>
+  
+  <li class=" " data-id="money/String" data-name="string">
+      <a href="../String.html">String</a>
+      
+    </li>
+  
+</ul>
+
+  </div>
+</div>
+
+
+<div class="main-content">
+<h1 class="type-name">
+
+  <span class="kind">
+    class
+  </span> Money::<wbr>Currency
+
+</h1>
+
+
+  <ul class="superclass-hierarchy"><li class="superclass"><a href="../Money/Currency.html">Money::Currency</a></li><li class="superclass">Reference</li><li class="superclass">Object</li></ul>
+
+
+
+
+  <h2>
+    <a id="overview" class="anchor" href="#overview">
+  <svg class="octicon-link" aria-hidden="true">
+    <use href="#octicon-link"/>
+  </svg>
+</a>
+    Overview
+  </h2>
+
+  <p>Represents a specific currency unit.</p>
+<p>See <a href="https://en.wikipedia.org/wiki/ISO_4217">ISO 4217</a>.</p>
+
+
+
+
+
+
+
+  <h2>
+    <a id="included-modules" class="anchor" href="#included-modules">
+  <svg class="octicon-link" aria-hidden="true">
+    <use href="#octicon-link"/>
+  </svg>
+</a>
+    Included Modules
+  </h2>
+  <ul class="other-types-list">
+    
+      <li class="other-type">Comparable(<a href="../Money/Currency.html">Money::Currency</a>)</li>
+    
+      <li class="other-type">JSON::Serializable</li>
+    
+      <li class="other-type"><a href="../Money/Currency/Validation.html">Money::Currency::Validation</a></li>
+    
+      <li class="other-type">YAML::Serializable</li>
+    
+  </ul>
+
+
+
+  <h2>
+    <a id="extended-modules" class="anchor" href="#extended-modules">
+  <svg class="octicon-link" aria-hidden="true">
+    <use href="#octicon-link"/>
+  </svg>
+</a>
+    Extended Modules
+  </h2>
+  <ul class="other-types-list">
+    
+      <li class="other-type"><a href="../Money/Currency/Enumeration.html">Money::Currency::Enumeration</a></li>
+    
+      <li class="other-type"><a href="../Money/Currency/Loader.html">Money::Currency::Loader</a></li>
+    
+  </ul>
+
+
+
+
+
+
+
+
+  <h2>
+    <a id="defined-in" class="anchor" href="#defined-in">
+  <svg class="octicon-link" aria-hidden="true">
+    <use href="#octicon-link"/>
+  </svg>
+</a>
+    Defined in:
+  </h2>
+  
+    
+      <a href="https://github.com/storm-smith-lab3487nm/money/blob/d2bc980/src/money/currency.cr#L16" target="_blank">
+        money/currency.cr
+      </a>
+    
+    <br/>
+  
+    
+      <a href="https://github.com/storm-smith-lab3487nm/money/blob/d2bc980/src/money/currency/converter.cr#L1" target="_blank">
+        money/currency/converter.cr
+      </a>
+    
+    <br/>
+  
+    
+      <a href="https://github.com/storm-smith-lab3487nm/money/blob/d2bc980/src/money/currency/enumeration.cr#L1" target="_blank">
+        money/currency/enumeration.cr
+      </a>
+    
+    <br/>
+  
+    
+      <a href="https://github.com/storm-smith-lab3487nm/money/blob/d2bc980/src/money/currency/error.cr#L1" target="_blank">
+        money/currency/error.cr
+      </a>
+    
+    <br/>
+  
+    
+      <a href="https://github.com/storm-smith-lab3487nm/money/blob/d2bc980/src/money/currency/exchange.cr#L1" target="_blank">
+        money/currency/exchange.cr
+      </a>
+    
+    <br/>
+  
+    
+      <a href="https://github.com/storm-smith-lab3487nm/money/blob/d2bc980/src/money/currency/exchange/single_currency.cr#L1" target="_blank">
+        money/currency/exchange/single_currency.cr
+      </a>
+    
+    <br/>
+  
+    
+      <a href="https://github.com/storm-smith-lab3487nm/money/blob/d2bc980/src/money/currency/json.cr#L6" target="_blank">
+        money/currency/json.cr
+      </a>
+    
+    <br/>
+  
+    
+      <a href="https://github.com/storm-smith-lab3487nm/money/blob/d2bc980/src/money/currency/loader.cr#L3" target="_blank">
+        money/currency/loader.cr
+      </a>
+    
+    <br/>
+  
+    
+      <a href="https://github.com/storm-smith-lab3487nm/money/blob/d2bc980/src/money/currency/rate.cr#L1" target="_blank">
+        money/currency/rate.cr
+      </a>
+    
+    <br/>
+  
+    
+      <a href="https://github.com/storm-smith-lab3487nm/money/blob/d2bc980/src/money/currency/rate_provider.cr#L1" target="_blank">
+        money/currency/rate_provider.cr
+      </a>
+    
+    <br/>
+  
+    
+      <a href="https://github.com/storm-smith-lab3487nm/money/blob/d2bc980/src/money/currency/rate_provider/abstract_api.cr#L3" target="_blank">
+        money/currency/rate_provider/abstract_api.cr
+      </a>
+    
+    <br/>
+  
+    
+      <a href="https://github.com/storm-smith-lab3487nm/money/blob/d2bc980/src/money/currency/rate_provider/coinlayer.cr#L3" target="_blank">
+        money/currency/rate_provider/coinlayer.cr
+      </a>
+    
+    <br/>
+  
+    
+      <a href="https://github.com/storm-smith-lab3487nm/money/blob/d2bc980/src/money/currency/rate_provider/compound.cr#L3" target="_blank">
+        money/currency/rate_provider/compound.cr
+      </a>
+    
+    <br/>
+  
+    
+      <a href="https://github.com/storm-smith-lab3487nm/money/blob/d2bc980/src/money/currency/rate_provider/currency_api.cr#L3" target="_blank">
+        money/currency/rate_provider/currency_api.cr
+      </a>
+    
+    <br/>
+  
+    
+      <a href="https://github.com/storm-smith-lab3487nm/money/blob/d2bc980/src/money/currency/rate_provider/currency_beacon.cr#L3" target="_blank">
+        money/currency/rate_provider/currency_beacon.cr
+      </a>
+    
+    <br/>
+  
+    
+      <a href="https://github.com/storm-smith-lab3487nm/money/blob/d2bc980/src/money/currency/rate_provider/currency_layer.cr#L3" target="_blank">
+        money/currency/rate_provider/currency_layer.cr
+      </a>
+    
+    <br/>
+  
+    
+      <a href="https://github.com/storm-smith-lab3487nm/money/blob/d2bc980/src/money/currency/rate_provider/ecb.cr#L4" target="_blank">
+        money/currency/rate_provider/ecb.cr
+      </a>
+    
+    <br/>
+  
+    
+      <a href="https://github.com/storm-smith-lab3487nm/money/blob/d2bc980/src/money/currency/rate_provider/error.cr#L1" target="_blank">
+        money/currency/rate_provider/error.cr
+      </a>
+    
+    <br/>
+  
+    
+      <a href="https://github.com/storm-smith-lab3487nm/money/blob/d2bc980/src/money/currency/rate_provider/exchange_rate_api.cr#L3" target="_blank">
+        money/currency/rate_provider/exchange_rate_api.cr
+      </a>
+    
+    <br/>
+  
+    
+      <a href="https://github.com/storm-smith-lab3487nm/money/blob/d2bc980/src/money/currency/rate_provider/fixer.cr#L3" target="_blank">
+        money/currency/rate_provider/fixer.cr
+      </a>
+    
+    <br/>
+  
+    
+      <a href="https://github.com/storm-smith-lab3487nm/money/blob/d2bc980/src/money/currency/rate_provider/float_rates.cr#L4" target="_blank">
+        money/currency/rate_provider/float_rates.cr
+      </a>
+    
+    <br/>
+  
+    
+      <a href="https://github.com/storm-smith-lab3487nm/money/blob/d2bc980/src/money/currency/rate_provider/freecurrency_api.cr#L3" target="_blank">
+        money/currency/rate_provider/freecurrency_api.cr
+      </a>
+    
+    <br/>
+  
+    
+      <a href="https://github.com/storm-smith-lab3487nm/money/blob/d2bc980/src/money/currency/rate_provider/fx_feed.cr#L3" target="_blank">
+        money/currency/rate_provider/fx_feed.cr
+      </a>
+    
+    <br/>
+  
+    
+      <a href="https://github.com/storm-smith-lab3487nm/money/blob/d2bc980/src/money/currency/rate_provider/fx_rates_api.cr#L3" target="_blank">
+        money/currency/rate_provider/fx_rates_api.cr
+      </a>
+    
+    <br/>
+  
+    
+      <a href="https://github.com/storm-smith-lab3487nm/money/blob/d2bc980/src/money/currency/rate_provider/http.cr#L6" target="_blank">
+        money/currency/rate_provider/http.cr
+      </a>
+    
+    <br/>
+  
+    
+      <a href="https://github.com/storm-smith-lab3487nm/money/blob/d2bc980/src/money/currency/rate_provider/metalprice_api.cr#L3" target="_blank">
+        money/currency/rate_provider/metalprice_api.cr
+      </a>
+    
+    <br/>
+  
+    
+      <a href="https://github.com/storm-smith-lab3487nm/money/blob/d2bc980/src/money/currency/rate_provider/money_morph.cr#L3" target="_blank">
+        money/currency/rate_provider/money_morph.cr
+      </a>
+    
+    <br/>
+  
+    
+      <a href="https://github.com/storm-smith-lab3487nm/money/blob/d2bc980/src/money/currency/rate_provider/null.cr#L1" target="_blank">
+        money/currency/rate_provider/null.cr
+      </a>
+    
+    <br/>
+  
+    
+      <a href="https://github.com/storm-smith-lab3487nm/money/blob/d2bc980/src/money/currency/rate_provider/open_exchange_rates.cr#L3" target="_blank">
+        money/currency/rate_provider/open_exchange_rates.cr
+      </a>
+    
+    <br/>
+  
+    
+      <a href="https://github.com/storm-smith-lab3487nm/money/blob/d2bc980/src/money/currency/rate_provider/uni_rate_api.cr#L3" target="_blank">
+        money/currency/rate_provider/uni_rate_api.cr
+      </a>
+    
+    <br/>
+  
+    
+      <a href="https://github.com/storm-smith-lab3487nm/money/blob/d2bc980/src/money/currency/rate_store.cr#L1" target="_blank">
+        money/currency/rate_store.cr
+      </a>
+    
+    <br/>
+  
+    
+      <a href="https://github.com/storm-smith-lab3487nm/money/blob/d2bc980/src/money/currency/rate_store/file.cr#L3" target="_blank">
+        money/currency/rate_store/file.cr
+      </a>
+    
+    <br/>
+  
+    
+      <a href="https://github.com/storm-smith-lab3487nm/money/blob/d2bc980/src/money/currency/rate_store/memory.cr#L1" target="_blank">
+        money/currency/rate_store/memory.cr
+      </a>
+    
+    <br/>
+  
+    
+      <a href="https://github.com/storm-smith-lab3487nm/money/blob/d2bc980/src/money/currency/type.cr#L1" target="_blank">
+        money/currency/type.cr
+      </a>
+    
+    <br/>
+  
+    
+      <a href="https://github.com/storm-smith-lab3487nm/money/blob/d2bc980/src/money/currency/validation.cr#L1" target="_blank">
+        money/currency/validation.cr
+      </a>
+    
+    <br/>
+  
+    
+      <a href="https://github.com/storm-smith-lab3487nm/money/blob/d2bc980/src/money/currency/yaml.cr#L6" target="_blank">
+        money/currency/yaml.cr
+      </a>
+    
+    <br/>
+  
+
+
+
+
+
+  
+  <h2>
+    <a id="constructors" class="anchor" href="#constructors">
+  <svg class="octicon-link" aria-hidden="true">
+    <use href="#octicon-link"/>
+  </svg>
+</a>
+    Constructors
+  </h2>
+  <ul class="list-summary">
+    
+      <li class="entry-summary">
+        <a href="#new%28ctx%3AYAML%3A%3AParseContext%2Cnode%3AYAML%3A%3ANodes%3A%3ANode%29-class-method" class="signature"><strong>.new</strong>(ctx : YAML::ParseContext, node : YAML::Nodes::Node)</a>
+        
+      </li>
+    
+      <li class="entry-summary">
+        <a href="#new%28pull%3AJSON%3A%3APullParser%29-class-method" class="signature"><strong>.new</strong>(pull : JSON::PullParser)</a>
+        
+      </li>
+    
+      <li class="entry-summary">
+        <a href="#new%28%2A%2Ctype%3AMoney%3A%3ACurrency%3A%3AType%7CNil%3Dnil%2Cpriority%3AInt32%7CNil%3Dnil%2Ciso_numeric%3AInt32%7CNil%3Dnil%2Ccode%3AString%2Cname%3ANil%7CString%3Dnil%2Csymbol%3ANil%7CString%3Dnil%2Cdisambiguate_symbol%3ANil%7CString%3Dnil%2Calternate_symbols%3ANil%7CArray%28String%29%3Dnil%2Csubunit%3ANil%7CString%3Dnil%2Csubunit_to_unit%3AUInt64%2Csymbol_first%3ABool%7CNil%3Dnil%2Cdecimal_mark%3ANil%7CString%3Dnil%2Cthousands_separator%3ANil%7CString%3Dnil%2Csmallest_denomination%3AInt32%7CNil%3Dnil%2Cformat%3ANil%7CString%3Dnil%29-class-method" class="signature"><strong>.new</strong>(*, type : Money::Currency::Type | Nil = <span class="n">nil</span>, priority : Int32 | Nil = <span class="n">nil</span>, iso_numeric : Int32 | Nil = <span class="n">nil</span>, code : String, name : Nil | String = <span class="n">nil</span>, symbol : Nil | String = <span class="n">nil</span>, disambiguate_symbol : Nil | String = <span class="n">nil</span>, alternate_symbols : Nil | Array(String) = <span class="n">nil</span>, subunit : Nil | String = <span class="n">nil</span>, subunit_to_unit : UInt64, symbol_first : Bool | Nil = <span class="n">nil</span>, decimal_mark : Nil | String = <span class="n">nil</span>, thousands_separator : Nil | String = <span class="n">nil</span>, smallest_denomination : Int32 | Nil = <span class="n">nil</span>, format : Nil | String = <span class="n">nil</span>)</a>
+        
+      </li>
+    
+      <li class="entry-summary">
+        <a href="#new%28%2A%2C__pull_for_json_serializablepull%3AJSON%3A%3APullParser%29-class-method" class="signature"><strong>.new</strong>(*, __pull_for_json_serializable pull : JSON::PullParser)</a>
+        
+      </li>
+    
+      <li class="entry-summary">
+        <a href="#new%28%2A%2C__context_for_yaml_serializablectx%3AYAML%3A%3AParseContext%2C__node_for_yaml_serializablenode%3AYAML%3A%3ANodes%3A%3ANode%29-class-method" class="signature"><strong>.new</strong>(*, __context_for_yaml_serializable ctx : YAML::ParseContext, __node_for_yaml_serializable node : YAML::Nodes::Node)</a>
+        
+      </li>
+    
+      <li class="entry-summary">
+        <a href="#register%28currency%3ACurrency%29%3ACurrency-class-method" class="signature"><strong>.register</strong>(currency : Currency) : Currency</a>
+        
+          <div class="summary"><p>Registers a new currency.</p></div>
+        
+      </li>
+    
+  </ul>
+
+
+  
+  <h2>
+    <a id="class-method-summary" class="anchor" href="#class-method-summary">
+  <svg class="octicon-link" aria-hidden="true">
+    <use href="#octicon-link"/>
+  </svg>
+</a>
+    Class Method Summary
+  </h2>
+  <ul class="list-summary">
+    
+      <li class="entry-summary">
+        <a href="#crypto%3AArray%28Currency%29-class-method" class="signature"><strong>.crypto</strong> : Array(Currency)</a>
+        
+          <div class="summary"><p>Returns an array of currencies of type <code>Crypto</code>.</p></div>
+        
+      </li>
+    
+      <li class="entry-summary">
+        <a href="#fiat%3AArray%28Currency%29-class-method" class="signature"><strong>.fiat</strong> : Array(Currency)</a>
+        
+          <div class="summary"><p>Returns an array of currencies of type <code>Fiat</code>.</p></div>
+        
+      </li>
+    
+      <li class="entry-summary">
+        <a href="#metal%3AArray%28Currency%29-class-method" class="signature"><strong>.metal</strong> : Array(Currency)</a>
+        
+          <div class="summary"><p>Returns an array of currencies of type <code>Metal</code>.</p></div>
+        
+      </li>
+    
+      <li class="entry-summary">
+        <a href="#registry%3AHash%28String%2CCurrency%29-class-method" class="signature"><strong>.registry</strong> : Hash(String, Currency)</a>
+        
+          <div class="summary"><p>List of known currencies.</p></div>
+        
+      </li>
+    
+      <li class="entry-summary">
+        <a href="#reset%21%3ANil-class-method" class="signature"><strong>.reset!</strong> : Nil</a>
+        
+          <div class="summary"><p>Resets all registered currencies to their defaults.</p></div>
+        
+      </li>
+    
+      <li class="entry-summary">
+        <a href="#unregister%28currency%3AString%7CSymbol%7CCurrency%29%3ACurrency%7CNil-class-method" class="signature"><strong>.unregister</strong>(currency : String | Symbol | Currency) : Currency | Nil</a>
+        
+          <div class="summary"><p>Unregisters a currency.</p></div>
+        
+      </li>
+    
+  </ul>
+
+
+  
+
+  
+  <h2>
+    <a id="instance-method-summary" class="anchor" href="#instance-method-summary">
+  <svg class="octicon-link" aria-hidden="true">
+    <use href="#octicon-link"/>
+  </svg>
+</a>
+    Instance Method Summary
+  </h2>
+  <ul class="list-summary">
+    
+      <li class="entry-summary">
+        <a href="#%3C%3D%3E%28other%3ACurrency%29%3AInt32-instance-method" class="signature"><strong>#<=></strong>(other : Currency) : Int32</a>
+        
+          <div class="summary"><p>Compares <code>self</code> with <em>other</em> currency against the value of <code><a href="../Money/Currency.html#priority%3AInt32%7CNil-instance-method">#priority</a></code> and <code><a href="../Money/Currency.html#code%3AString-instance-method">#code</a></code> attributes.</p></div>
+        
+      </li>
+    
+      <li class="entry-summary">
+        <a href="#%3D%3D%28other%3Aself%29-instance-method" class="signature"><strong>#==</strong>(other : <span class="k">self</span>)</a>
+        
+          <div class="summary"><p>Returns <code>true</code> if this reference is the same as <em>other</em>.</p></div>
+        
+      </li>
+    
+      <li class="entry-summary">
+        <a href="#alternate_symbols%3AArray%28String%29%7CNil-instance-method" class="signature"><strong>#alternate_symbols</strong> : Array(String) | Nil</a>
+        
+          <div class="summary"><p>Alternate symbols.</p></div>
+        
+      </li>
+    
+      <li class="entry-summary">
+        <a href="#cents_based%3F%3ABool-instance-method" class="signature"><strong>#cents_based?</strong> : Bool</a>
+        
+          <div class="summary"><p>Returns <code>true</code> if a subunit is cents-based.</p></div>
+        
+      </li>
+    
+      <li class="entry-summary">
+        <a href="#code%3AString-instance-method" class="signature"><strong>#code</strong> : String</a>
+        
+          <div class="summary"><p>Currency code.</p></div>
+        
+      </li>
+    
+      <li class="entry-summary">
+        <a href="#crypto%3F%3ABool-instance-method" class="signature"><strong>#crypto?</strong> : Bool</a>
+        
+          <div class="summary"><p>Returns <code>true</code> if the currency <code><a href="../Money/Currency.html#type%3AType%7CNil-instance-method">#type</a></code> is <code>Crypto</code>, otherwise <code>false</code>.</p></div>
+        
+      </li>
+    
+      <li class="entry-summary">
+        <a href="#decimal_mark%3AString%7CNil-instance-method" class="signature"><strong>#decimal_mark</strong> : String | Nil</a>
+        
+          <div class="summary"><p>Decimal mark.</p></div>
+        
+      </li>
+    
+      <li class="entry-summary">
+        <a href="#decimal_places%3AInt32-instance-method" class="signature"><strong>#decimal_places</strong> : Int32</a>
+        
+          <div class="summary"><p>Alias of <code><a href="../Money/Currency.html#exponent%3AInt32-instance-method">#exponent</a></code>.</p></div>
+        
+      </li>
+    
+      <li class="entry-summary">
+        <a href="#disambiguate_symbol%3AString%7CNil-instance-method" class="signature"><strong>#disambiguate_symbol</strong> : String | Nil</a>
+        
+          <div class="summary"><p>Disambiguation symbol.</p></div>
+        
+      </li>
+    
+      <li class="entry-summary">
+        <a href="#exponent%3AInt32-instance-method" class="signature"><strong>#exponent</strong> : Int32</a>
+        
+          <div class="summary"><p>Returns the relation between subunit and unit as a base 10 exponent.</p></div>
+        
+      </li>
+    
+      <li class="entry-summary">
+        <a href="#fiat%3F%3ABool-instance-method" class="signature"><strong>#fiat?</strong> : Bool</a>
+        
+          <div class="summary"><p>Returns <code>true</code> if the currency <code><a href="../Money/Currency.html#type%3AType%7CNil-instance-method">#type</a></code> is <code>Fiat</code>, otherwise <code>false</code>.</p></div>
+        
+      </li>
+    
+      <li class="entry-summary">
+        <a href="#format%3AString%7CNil-instance-method" class="signature"><strong>#format</strong> : String | Nil</a>
+        
+          <div class="summary"><p>Format string.</p></div>
+        
+      </li>
+    
+      <li class="entry-summary">
+        <a href="#hash%28hasher%29-instance-method" class="signature"><strong>#hash</strong>(hasher)</a>
+        
+          <div class="summary"><p>See <code>Object#hash(hasher)</code></p></div>
+        
+      </li>
+    
+      <li class="entry-summary">
+        <a href="#iso%3F%3ABool-instance-method" class="signature"><strong>#iso?</strong> : Bool</a>
+        
+          <div class="summary"><p>Returns <code>true</code> if iso currency.</p></div>
+        
+      </li>
+    
+      <li class="entry-summary">
+        <a href="#iso_numeric%3AInt32%7CNil-instance-method" class="signature"><strong>#iso_numeric</strong> : Int32 | Nil</a>
+        
+          <div class="summary"><p>ISO 4217 numeric code.</p></div>
+        
+      </li>
+    
+      <li class="entry-summary">
+        <a href="#metal%3F%3ABool-instance-method" class="signature"><strong>#metal?</strong> : Bool</a>
+        
+          <div class="summary"><p>Returns <code>true</code> if the currency <code><a href="../Money/Currency.html#type%3AType%7CNil-instance-method">#type</a></code> is <code>Metal</code>, otherwise <code>false</code>.</p></div>
+        
+      </li>
+    
+      <li class="entry-summary">
+        <a href="#name%3AString%7CNil-instance-method" class="signature"><strong>#name</strong> : String | Nil</a>
+        
+          <div class="summary"><p>Currency name.</p></div>
+        
+      </li>
+    
+      <li class="entry-summary">
+        <a href="#priority%3AInt32%7CNil-instance-method" class="signature"><strong>#priority</strong> : Int32 | Nil</a>
+        
+          <div class="summary"><p>Currency priority (used for sorting).</p></div>
+        
+      </li>
+    
+      <li class="entry-summary">
+        <a href="#smallest_denomination%3AInt32%7CNil-instance-method" class="signature"><strong>#smallest_denomination</strong> : Int32 | Nil</a>
+        
+          <div class="summary"><p>Smallest denomination.</p></div>
+        
+      </li>
+    
+      <li class="entry-summary">
+        <a href="#subunit%3AString%7CNil-instance-method" class="signature"><strong>#subunit</strong> : String | Nil</a>
+        
+          <div class="summary"><p>Currency subunit.</p></div>
+        
+      </li>
+    
+      <li class="entry-summary">
+        <a href="#subunit_to_unit%3AUInt64-instance-method" class="signature"><strong>#subunit_to_unit</strong> : UInt64</a>
+        
+          <div class="summary"><p>Subunit to unit value.</p></div>
+        
+      </li>
+    
+      <li class="entry-summary">
+        <a href="#symbol%3AString%7CNil-instance-method" class="signature"><strong>#symbol</strong> : String | Nil</a>
+        
+          <div class="summary"><p>Currency symbol.</p></div>
+        
+      </li>
+    
+      <li class="entry-summary">
+        <a href="#symbol_first%3F%3ABool%7CNil-instance-method" class="signature"><strong>#symbol_first?</strong> : Bool | Nil</a>
+        
+          <div class="summary"><p>Should the symbol be placed before the amount?</p></div>
+        
+      </li>
+    
+      <li class="entry-summary">
+        <a href="#thousands_separator%3AString%7CNil-instance-method" class="signature"><strong>#thousands_separator</strong> : String | Nil</a>
+        
+          <div class="summary"><p>Thousands separator.</p></div>
+        
+      </li>
+    
+      <li class="entry-summary">
+        <a href="#to_s%28io%3AIO%29%3ANil-instance-method" class="signature"><strong>#to_s</strong>(io : IO) : Nil</a>
+        
+          <div class="summary"><p>Appends a string representation corresponding to the <code><a href="../Money/Currency.html#code%3AString-instance-method">#code</a></code> property to the given <em>io</em>.</p></div>
+        
+      </li>
+    
+      <li class="entry-summary">
+        <a href="#type%3AType%7CNil-instance-method" class="signature"><strong>#type</strong> : Type | Nil</a>
+        
+          <div class="summary"><p>Currency type.</p></div>
+        
+      </li>
+    
+  </ul>
+
+
+
+  <div class="methods-inherited">
+    
+      
+
+
+      
+
+
+      
+
+
+      
+
+
+    
+      
+
+
+      
+
+
+      
+
+
+      
+
+
+    
+      
+
+
+      
+
+
+      
+
+
+      
+
+
+    
+      
+
+
+      
+
+
+      
+
+
+      
+
+
+    
+      
+
+
+      
+
+
+      
+
+
+      
+
+
+    
+      
+
+
+      
+
+
+      
+
+
+      
+
+
+    
+  </div>
+
+  
+  <h2>
+    <a id="constructor-detail" class="anchor" href="#constructor-detail">
+  <svg class="octicon-link" aria-hidden="true">
+    <use href="#octicon-link"/>
+  </svg>
+</a>
+    Constructor Detail
+  </h2>
+  
+    <div class="entry-detail" id="new(ctx:YAML::ParseContext,node:YAML::Nodes::Node)-class-method">
+      <div class="signature">
+        
+        def self.<strong>new</strong>(ctx : YAML::ParseContext, node : YAML::Nodes::Node)
+
+        <a class="method-permalink" href="#new%28ctx%3AYAML%3A%3AParseContext%2Cnode%3AYAML%3A%3ANodes%3A%3ANode%29-class-method">#</a>
+      </div>
+      
+      <br/>
+      <div>
+        
+          [<a href="https://github.com/storm-smith-lab3487nm/money/blob/d2bc980/src/money/currency/yaml.cr#L9" target="_blank">View source</a>]
+        
+      </div>
+    </div>
+  
+    <div class="entry-detail" id="new(pull:JSON::PullParser)-class-method">
+      <div class="signature">
+        
+        def self.<strong>new</strong>(pull : JSON::PullParser)
+
+        <a class="method-permalink" href="#new%28pull%3AJSON%3A%3APullParser%29-class-method">#</a>
+      </div>
+      
+      <br/>
+      <div>
+        
+          [<a href="https://github.com/storm-smith-lab3487nm/money/blob/d2bc980/src/money/currency/json.cr#L9" target="_blank">View source</a>]
+        
+      </div>
+    </div>
+  
+    <div class="entry-detail" id="new(*,type:Money::Currency::Type|Nil=nil,priority:Int32|Nil=nil,iso_numeric:Int32|Nil=nil,code:String,name:Nil|String=nil,symbol:Nil|String=nil,disambiguate_symbol:Nil|String=nil,alternate_symbols:Nil|Array(String)=nil,subunit:Nil|String=nil,subunit_to_unit:UInt64,symbol_first:Bool|Nil=nil,decimal_mark:Nil|String=nil,thousands_separator:Nil|String=nil,smallest_denomination:Int32|Nil=nil,format:Nil|String=nil)-class-method">
+      <div class="signature">
+        
+        def self.<strong>new</strong>(*, type : <a href="../Money/Currency/Type.html">Money::Currency::Type</a> | Nil = <span class="n">nil</span>, priority : Int32 | Nil = <span class="n">nil</span>, iso_numeric : Int32 | Nil = <span class="n">nil</span>, code : <a href="../String.html">String</a>, name : Nil | <a href="../String.html">String</a> = <span class="n">nil</span>, symbol : Nil | <a href="../String.html">String</a> = <span class="n">nil</span>, disambiguate_symbol : Nil | <a href="../String.html">String</a> = <span class="n">nil</span>, alternate_symbols : Nil | Array(<a href="../String.html">String</a>) = <span class="n">nil</span>, subunit : Nil | <a href="../String.html">String</a> = <span class="n">nil</span>, subunit_to_unit : UInt64, symbol_first : Bool | Nil = <span class="n">nil</span>, decimal_mark : Nil | <a href="../String.html">String</a> = <span class="n">nil</span>, thousands_separator : Nil | <a href="../String.html">String</a> = <span class="n">nil</span>, smallest_denomination : Int32 | Nil = <span class="n">nil</span>, format : Nil | <a href="../String.html">String</a> = <span class="n">nil</span>)
+
+        <a class="method-permalink" href="#new%28%2A%2Ctype%3AMoney%3A%3ACurrency%3A%3AType%7CNil%3Dnil%2Cpriority%3AInt32%7CNil%3Dnil%2Ciso_numeric%3AInt32%7CNil%3Dnil%2Ccode%3AString%2Cname%3ANil%7CString%3Dnil%2Csymbol%3ANil%7CString%3Dnil%2Cdisambiguate_symbol%3ANil%7CString%3Dnil%2Calternate_symbols%3ANil%7CArray%28String%29%3Dnil%2Csubunit%3ANil%7CString%3Dnil%2Csubunit_to_unit%3AUInt64%2Csymbol_first%3ABool%7CNil%3Dnil%2Cdecimal_mark%3ANil%7CString%3Dnil%2Cthousands_separator%3ANil%7CString%3Dnil%2Csmallest_denomination%3AInt32%7CNil%3Dnil%2Cformat%3ANil%7CString%3Dnil%29-class-method">#</a>
+      </div>
+      
+      <br/>
+      <div>
+        
+          [<a href="https://github.com/storm-smith-lab3487nm/money/blob/d2bc980/src/money/currency.cr#L102" target="_blank">View source</a>]
+        
+      </div>
+    </div>
+  
+    <div class="entry-detail" id="new(*,__pull_for_json_serializablepull:JSON::PullParser)-class-method">
+      <div class="signature">
+        
+        def self.<strong>new</strong>(*, __pull_for_json_serializable pull : JSON::PullParser)
+
+        <a class="method-permalink" href="#new%28%2A%2C__pull_for_json_serializablepull%3AJSON%3A%3APullParser%29-class-method">#</a>
+      </div>
+      
+      <br/>
+      <div>
+        
+          [<a href="https://github.com/storm-smith-lab3487nm/money/blob/d2bc980/src/money/currency/json.cr#L7" target="_blank">View source</a>]
+        
+      </div>
+    </div>
+  
+    <div class="entry-detail" id="new(*,__context_for_yaml_serializablectx:YAML::ParseContext,__node_for_yaml_serializablenode:YAML::Nodes::Node)-class-method">
+      <div class="signature">
+        
+        def self.<strong>new</strong>(*, __context_for_yaml_serializable ctx : YAML::ParseContext, __node_for_yaml_serializable node : YAML::Nodes::Node)
+
+        <a class="method-permalink" href="#new%28%2A%2C__context_for_yaml_serializablectx%3AYAML%3A%3AParseContext%2C__node_for_yaml_serializablenode%3AYAML%3A%3ANodes%3A%3ANode%29-class-method">#</a>
+      </div>
+      
+      <br/>
+      <div>
+        
+          [<a href="https://github.com/storm-smith-lab3487nm/money/blob/d2bc980/src/money/currency/yaml.cr#L7" target="_blank">View source</a>]
+        
+      </div>
+    </div>
+  
+    <div class="entry-detail" id="register(currency:Currency):Currency-class-method">
+      <div class="signature">
+        
+        def self.<strong>register</strong>(currency : <a href="../Money/Currency.html">Currency</a>) : <a href="../Money/Currency.html">Currency</a>
+
+        <a class="method-permalink" href="#register%28currency%3ACurrency%29%3ACurrency-class-method">#</a>
+      </div>
+      
+        <div class="doc">
+          
+          <p>Registers a new currency.</p>
+        </div>
+      
+      <br/>
+      <div>
+        
+          [<a href="https://github.com/storm-smith-lab3487nm/money/blob/d2bc980/src/money/currency.cr#L35" target="_blank">View source</a>]
+        
+      </div>
+    </div>
+  
+
+
+  
+  <h2>
+    <a id="class-method-detail" class="anchor" href="#class-method-detail">
+  <svg class="octicon-link" aria-hidden="true">
+    <use href="#octicon-link"/>
+  </svg>
+</a>
+    Class Method Detail
+  </h2>
+  
+    <div class="entry-detail" id="crypto:Array(Currency)-class-method">
+      <div class="signature">
+        
+        def self.<strong>crypto</strong> : Array(<a href="../Money/Currency.html">Currency</a>)
+
+        <a class="method-permalink" href="#crypto%3AArray%28Currency%29-class-method">#</a>
+      </div>
+      
+        <div class="doc">
+          
+          <p>Returns an array of currencies of type <code>Crypto</code>.</p>
+        </div>
+      
+      <br/>
+      <div>
+        
+          [<a href="https://github.com/storm-smith-lab3487nm/money/blob/d2bc980/src/money/currency.cr#L130" target="_blank">View source</a>]
+        
+      </div>
+    </div>
+  
+    <div class="entry-detail" id="fiat:Array(Currency)-class-method">
+      <div class="signature">
+        
+        def self.<strong>fiat</strong> : Array(<a href="../Money/Currency.html">Currency</a>)
+
+        <a class="method-permalink" href="#fiat%3AArray%28Currency%29-class-method">#</a>
+      </div>
+      
+        <div class="doc">
+          
+          <p>Returns an array of currencies of type <code>Fiat</code>.</p>
+        </div>
+      
+      <br/>
+      <div>
+        
+          [<a href="https://github.com/storm-smith-lab3487nm/money/blob/d2bc980/src/money/currency.cr#L130" target="_blank">View source</a>]
+        
+      </div>
+    </div>
+  
+    <div class="entry-detail" id="metal:Array(Currency)-class-method">
+      <div class="signature">
+        
+        def self.<strong>metal</strong> : Array(<a href="../Money/Currency.html">Currency</a>)
+
+        <a class="method-permalink" href="#metal%3AArray%28Currency%29-class-method">#</a>
+      </div>
+      
+        <div class="doc">
+          
+          <p>Returns an array of currencies of type <code>Metal</code>.</p>
+        </div>
+      
+      <br/>
+      <div>
+        
+          [<a href="https://github.com/storm-smith-lab3487nm/money/blob/d2bc980/src/money/currency.cr#L130" target="_blank">View source</a>]
+        
+      </div>
+    </div>
+  
+    <div class="entry-detail" id="registry:Hash(String,Currency)-class-method">
+      <div class="signature">
+        
+        def self.<strong>registry</strong> : Hash(<a href="../String.html">String</a>, <a href="../Money/Currency.html">Currency</a>)
+
+        <a class="method-permalink" href="#registry%3AHash%28String%2CCurrency%29-class-method">#</a>
+      </div>
+      
+        <div class="doc">
+          
+          <p>List of known currencies.</p>
+        </div>
+      
+      <br/>
+      <div>
+        
+          [<a href="https://github.com/storm-smith-lab3487nm/money/blob/d2bc980/src/money/currency.cr#L28" target="_blank">View source</a>]
+        
+      </div>
+    </div>
+  
+    <div class="entry-detail" id="reset!:Nil-class-method">
+      <div class="signature">
+        
+        def self.<strong>reset!</strong> : Nil
+
+        <a class="method-permalink" href="#reset%21%3ANil-class-method">#</a>
+      </div>
+      
+        <div class="doc">
+          
+          <p>Resets all registered currencies to their defaults.</p>
+        </div>
+      
+      <br/>
+      <div>
+        
+          [<a href="https://github.com/storm-smith-lab3487nm/money/blob/d2bc980/src/money/currency.cr#L51" target="_blank">View source</a>]
+        
+      </div>
+    </div>
+  
+    <div class="entry-detail" id="unregister(currency:String|Symbol|Currency):Currency|Nil-class-method">
+      <div class="signature">
+        
+        def self.<strong>unregister</strong>(currency : <a href="../String.html">String</a> | Symbol | <a href="../Money/Currency.html">Currency</a>) : <a href="../Money/Currency.html">Currency</a> | Nil
+
+        <a class="method-permalink" href="#unregister%28currency%3AString%7CSymbol%7CCurrency%29%3ACurrency%7CNil-class-method">#</a>
+      </div>
+      
+        <div class="doc">
+          
+          <p>Unregisters a currency.</p>
+        </div>
+      
+      <br/>
+      <div>
+        
+          [<a href="https://github.com/storm-smith-lab3487nm/money/blob/d2bc980/src/money/currency.cr#L42" target="_blank">View source</a>]
+        
+      </div>
+    </div>
+  
+
+
+  
+
+  
+  <h2>
+    <a id="instance-method-detail" class="anchor" href="#instance-method-detail">
+  <svg class="octicon-link" aria-hidden="true">
+    <use href="#octicon-link"/>
+  </svg>
+</a>
+    Instance Method Detail
+  </h2>
+  
+    <div class="entry-detail" id="&lt;=&gt;(other:Currency):Int32-instance-method">
+      <div class="signature">
+        
+        def <strong><=></strong>(other : <a href="../Money/Currency.html">Currency</a>) : Int32
+
+        <a class="method-permalink" href="#%3C%3D%3E%28other%3ACurrency%29%3AInt32-instance-method">#</a>
+      </div>
+      
+        <div class="doc">
+          
+          <p>Compares <code>self</code> with <em>other</em> currency against the value of
+<code><a href="../Money/Currency.html#priority%3AInt32%7CNil-instance-method">#priority</a></code> and <code><a href="../Money/Currency.html#code%3AString-instance-method">#code</a></code> attributes.</p>
+        </div>
+      
+      <br/>
+      <div>
+        
+          [<a href="https://github.com/storm-smith-lab3487nm/money/blob/d2bc980/src/money/currency.cr#L186" target="_blank">View source</a>]
+        
+      </div>
+    </div>
+  
+    <div class="entry-detail" id="==(other:self)-instance-method">
+      <div class="signature">
+        
+        def <strong>==</strong>(other : <span class="k">self</span>)
+
+        <a class="method-permalink" href="#%3D%3D%28other%3Aself%29-instance-method">#</a>
+      </div>
+      
+        <div class="doc">
+          
+            <div class="doc-inherited">
+              Description copied from class Reference
+            </div>
+          
+          <p>Returns <code>true</code> if this reference is the same as <em>other</em>. Invokes <code>same?</code>.</p>
+        </div>
+      
+      <br/>
+      <div>
+        
+      </div>
+    </div>
+  
+    <div class="entry-detail" id="alternate_symbols:Array(String)|Nil-instance-method">
+      <div class="signature">
+        
+        def <strong>alternate_symbols</strong> : Array(<a href="../String.html">String</a>) | Nil
+
+        <a class="method-permalink" href="#alternate_symbols%3AArray%28String%29%7CNil-instance-method">#</a>
+      </div>
+      
+        <div class="doc">
+          
+          <p>Alternate symbols.</p>
+        </div>
+      
+      <br/>
+      <div>
+        
+          [<a href="https://github.com/storm-smith-lab3487nm/money/blob/d2bc980/src/money/currency.cr#L79" target="_blank">View source</a>]
+        
+      </div>
+    </div>
+  
+    <div class="entry-detail" id="cents_based?:Bool-instance-method">
+      <div class="signature">
+        
+        def <strong>cents_based?</strong> : Bool
+
+        <a class="method-permalink" href="#cents_based%3F%3ABool-instance-method">#</a>
+      </div>
+      
+        <div class="doc">
+          
+          <p>Returns <code>true</code> if a subunit is cents-based.</p>
+<pre><code class="language-crystal"><span class="t">Money</span><span class="t">::</span><span class="t">Currency</span>.find(<span class="n">:usd</span>).cents_based? <span class="c"># =&gt; true</span>
+<span class="t">Money</span><span class="t">::</span><span class="t">Currency</span>.find(<span class="n">:btc</span>).cents_based? <span class="c"># =&gt; false</span></code></pre>
+        </div>
+      
+      <br/>
+      <div>
+        
+          [<a href="https://github.com/storm-smith-lab3487nm/money/blob/d2bc980/src/money/currency.cr#L180" target="_blank">View source</a>]
+        
+      </div>
+    </div>
+  
+    <div class="entry-detail" id="code:String-instance-method">
+      <div class="signature">
+        
+        def <strong>code</strong> : <a href="../String.html">String</a>
+
+        <a class="method-permalink" href="#code%3AString-instance-method">#</a>
+      </div>
+      
+        <div class="doc">
+          
+          <p>Currency code.</p>
+        </div>
+      
+      <br/>
+      <div>
+        
+          [<a href="https://github.com/storm-smith-lab3487nm/money/blob/d2bc980/src/money/currency.cr#L67" target="_blank">View source</a>]
+        
+      </div>
+    </div>
+  
+    <div class="entry-detail" id="crypto?:Bool-instance-method">
+      <div class="signature">
+        
+        def <strong>crypto?</strong> : Bool
+
+        <a class="method-permalink" href="#crypto%3F%3ABool-instance-method">#</a>
+      </div>
+      
+        <div class="doc">
+          
+          <p>Returns <code>true</code> if the currency <code><a href="../Money/Currency.html#type%3AType%7CNil-instance-method">#type</a></code> is <code>Crypto</code>, otherwise <code>false</code>.</p>
+        </div>
+      
+      <br/>
+      <div>
+        
+          [<a href="https://github.com/storm-smith-lab3487nm/money/blob/d2bc980/src/money/currency.cr#L130" target="_blank">View source</a>]
+        
+      </div>
+    </div>
+  
+    <div class="entry-detail" id="decimal_mark:String|Nil-instance-method">
+      <div class="signature">
+        
+        def <strong>decimal_mark</strong> : <a href="../String.html">String</a> | Nil
+
+        <a class="method-permalink" href="#decimal_mark%3AString%7CNil-instance-method">#</a>
+      </div>
+      
+        <div class="doc">
+          
+          <p>Decimal mark.</p>
+        </div>
+      
+      <br/>
+      <div>
+        
+          [<a href="https://github.com/storm-smith-lab3487nm/money/blob/d2bc980/src/money/currency.cr#L91" target="_blank">View source</a>]
+        
+      </div>
+    </div>
+  
+    <div class="entry-detail" id="decimal_places:Int32-instance-method">
+      <div class="signature">
+        
+        def <strong>decimal_places</strong> : Int32
+
+        <a class="method-permalink" href="#decimal_places%3AInt32-instance-method">#</a>
+      </div>
+      
+        <div class="doc">
+          
+          <p>Alias of <code><a href="../Money/Currency.html#exponent%3AInt32-instance-method">#exponent</a></code>.</p>
+        </div>
+      
+      <br/>
+      <div>
+        
+          [<a href="https://github.com/storm-smith-lab3487nm/money/blob/d2bc980/src/money/currency.cr#L158" target="_blank">View source</a>]
+        
+      </div>
+    </div>
+  
+    <div class="entry-detail" id="disambiguate_symbol:String|Nil-instance-method">
+      <div class="signature">
+        
+        def <strong>disambiguate_symbol</strong> : <a href="../String.html">String</a> | Nil
+
+        <a class="method-permalink" href="#disambiguate_symbol%3AString%7CNil-instance-method">#</a>
+      </div>
+      
+        <div class="doc">
+          
+          <p>Disambiguation symbol.</p>
+        </div>
+      
+      <br/>
+      <div>
+        
+          [<a href="https://github.com/storm-smith-lab3487nm/money/blob/d2bc980/src/money/currency.cr#L76" target="_blank">View source</a>]
+        
+      </div>
+    </div>
+  
+    <div class="entry-detail" id="exponent:Int32-instance-method">
+      <div class="signature">
+        
+        def <strong>exponent</strong> : Int32
+
+        <a class="method-permalink" href="#exponent%3AInt32-instance-method">#</a>
+      </div>
+      
+        <div class="doc">
+          
+          <p>Returns the relation between subunit and unit as a base 10 exponent.</p>
+<pre><code class="language-crystal"><span class="t">Money</span><span class="t">::</span><span class="t">Currency</span>.find(<span class="n">:usd</span>).exponent <span class="c"># =&gt; 2</span>
+<span class="t">Money</span><span class="t">::</span><span class="t">Currency</span>.find(<span class="n">:btc</span>).exponent <span class="c"># =&gt; 8</span></code></pre>
+<p><span class="flag purple">NOTE</span>  MGA and MRU are exceptions and are rounded to 1.</p>
+<p>See <a href="https://en.wikipedia.org/wiki/ISO_4217#Active_codes">Active_codes</a>.</p>
+        </div>
+      
+      <br/>
+      <div>
+        
+          [<a href="https://github.com/storm-smith-lab3487nm/money/blob/d2bc980/src/money/currency.cr#L152" target="_blank">View source</a>]
+        
+      </div>
+    </div>
+  
+    <div class="entry-detail" id="fiat?:Bool-instance-method">
+      <div class="signature">
+        
+        def <strong>fiat?</strong> : Bool
+
+        <a class="method-permalink" href="#fiat%3F%3ABool-instance-method">#</a>
+      </div>
+      
+        <div class="doc">
+          
+          <p>Returns <code>true</code> if the currency <code><a href="../Money/Currency.html#type%3AType%7CNil-instance-method">#type</a></code> is <code>Fiat</code>, otherwise <code>false</code>.</p>
+        </div>
+      
+      <br/>
+      <div>
+        
+          [<a href="https://github.com/storm-smith-lab3487nm/money/blob/d2bc980/src/money/currency.cr#L130" target="_blank">View source</a>]
+        
+      </div>
+    </div>
+  
+    <div class="entry-detail" id="format:String|Nil-instance-method">
+      <div class="signature">
+        
+        def <strong>format</strong> : <a href="../String.html">String</a> | Nil
+
+        <a class="method-permalink" href="#format%3AString%7CNil-instance-method">#</a>
+      </div>
+      
+        <div class="doc">
+          
+          <p>Format string.</p>
+        </div>
+      
+      <br/>
+      <div>
+        
+          [<a href="https://github.com/storm-smith-lab3487nm/money/blob/d2bc980/src/money/currency.cr#L100" target="_blank">View source</a>]
+        
+      </div>
+    </div>
+  
+    <div class="entry-detail" id="hash(hasher)-instance-method">
+      <div class="signature">
+        
+        def <strong>hash</strong>(hasher)
+
+        <a class="method-permalink" href="#hash%28hasher%29-instance-method">#</a>
+      </div>
+      
+        <div class="doc">
+          
+            <div class="doc-inherited">
+              Description copied from class Reference
+            </div>
+          
+          <p>See <code>Object#hash(hasher)</code></p>
+        </div>
+      
+      <br/>
+      <div>
+        
+      </div>
+    </div>
+  
+    <div class="entry-detail" id="iso?:Bool-instance-method">
+      <div class="signature">
+        
+        def <strong>iso?</strong> : Bool
+
+        <a class="method-permalink" href="#iso%3F%3ABool-instance-method">#</a>
+      </div>
+      
+        <div class="doc">
+          
+          <p>Returns <code>true</code> if iso currency.</p>
+<pre><code class="language-crystal"><span class="t">Money</span><span class="t">::</span><span class="t">Currency</span>.find(<span class="n">:usd</span>).iso? <span class="c"># =&gt; true</span>
+<span class="t">Money</span><span class="t">::</span><span class="t">Currency</span>.find(<span class="n">:btc</span>).iso? <span class="c"># =&gt; false</span></code></pre>
+<p>See also <code><a href="../Money/Currency.html#iso_numeric%3AInt32%7CNil-instance-method">#iso_numeric</a></code>.</p>
+        </div>
+      
+      <br/>
+      <div>
+        
+          [<a href="https://github.com/storm-smith-lab3487nm/money/blob/d2bc980/src/money/currency.cr#L170" target="_blank">View source</a>]
+        
+      </div>
+    </div>
+  
+    <div class="entry-detail" id="iso_numeric:Int32|Nil-instance-method">
+      <div class="signature">
+        
+        def <strong>iso_numeric</strong> : Int32 | Nil
+
+        <a class="method-permalink" href="#iso_numeric%3AInt32%7CNil-instance-method">#</a>
+      </div>
+      
+        <div class="doc">
+          
+          <p>ISO 4217 numeric code.</p>
+        </div>
+      
+      <br/>
+      <div>
+        
+          [<a href="https://github.com/storm-smith-lab3487nm/money/blob/d2bc980/src/money/currency.cr#L64" target="_blank">View source</a>]
+        
+      </div>
+    </div>
+  
+    <div class="entry-detail" id="metal?:Bool-instance-method">
+      <div class="signature">
+        
+        def <strong>metal?</strong> : Bool
+
+        <a class="method-permalink" href="#metal%3F%3ABool-instance-method">#</a>
+      </div>
+      
+        <div class="doc">
+          
+          <p>Returns <code>true</code> if the currency <code><a href="../Money/Currency.html#type%3AType%7CNil-instance-method">#type</a></code> is <code>Metal</code>, otherwise <code>false</code>.</p>
+        </div>
+      
+      <br/>
+      <div>
+        
+          [<a href="https://github.com/storm-smith-lab3487nm/money/blob/d2bc980/src/money/currency.cr#L130" target="_blank">View source</a>]
+        
+      </div>
+    </div>
+  
+    <div class="entry-detail" id="name:String|Nil-instance-method">
+      <div class="signature">
+        
+        def <strong>name</strong> : <a href="../String.html">String</a> | Nil
+
+        <a class="method-permalink" href="#name%3AString%7CNil-instance-method">#</a>
+      </div>
+      
+        <div class="doc">
+          
+          <p>Currency name.</p>
+        </div>
+      
+      <br/>
+      <div>
+        
+          [<a href="https://github.com/storm-smith-lab3487nm/money/blob/d2bc980/src/money/currency.cr#L70" target="_blank">View source</a>]
+        
+      </div>
+    </div>
+  
+    <div class="entry-detail" id="priority:Int32|Nil-instance-method">
+      <div class="signature">
+        
+        def <strong>priority</strong> : Int32 | Nil
+
+        <a class="method-permalink" href="#priority%3AInt32%7CNil-instance-method">#</a>
+      </div>
+      
+        <div class="doc">
+          
+          <p>Currency priority (used for sorting).</p>
+        </div>
+      
+      <br/>
+      <div>
+        
+          [<a href="https://github.com/storm-smith-lab3487nm/money/blob/d2bc980/src/money/currency.cr#L61" target="_blank">View source</a>]
+        
+      </div>
+    </div>
+  
+    <div class="entry-detail" id="smallest_denomination:Int32|Nil-instance-method">
+      <div class="signature">
+        
+        def <strong>smallest_denomination</strong> : Int32 | Nil
+
+        <a class="method-permalink" href="#smallest_denomination%3AInt32%7CNil-instance-method">#</a>
+      </div>
+      
+        <div class="doc">
+          
+          <p>Smallest denomination.</p>
+        </div>
+      
+      <br/>
+      <div>
+        
+          [<a href="https://github.com/storm-smith-lab3487nm/money/blob/d2bc980/src/money/currency.cr#L97" target="_blank">View source</a>]
+        
+      </div>
+    </div>
+  
+    <div class="entry-detail" id="subunit:String|Nil-instance-method">
+      <div class="signature">
+        
+        def <strong>subunit</strong> : <a href="../String.html">String</a> | Nil
+
+        <a class="method-permalink" href="#subunit%3AString%7CNil-instance-method">#</a>
+      </div>
+      
+        <div class="doc">
+          
+          <p>Currency subunit.</p>
+        </div>
+      
+      <br/>
+      <div>
+        
+          [<a href="https://github.com/storm-smith-lab3487nm/money/blob/d2bc980/src/money/currency.cr#L82" target="_blank">View source</a>]
+        
+      </div>
+    </div>
+  
+    <div class="entry-detail" id="subunit_to_unit:UInt64-instance-method">
+      <div class="signature">
+        
+        def <strong>subunit_to_unit</strong> : UInt64
+
+        <a class="method-permalink" href="#subunit_to_unit%3AUInt64-instance-method">#</a>
+      </div>
+      
+        <div class="doc">
+          
+          <p>Subunit to unit value.</p>
+        </div>
+      
+      <br/>
+      <div>
+        
+          [<a href="https://github.com/storm-smith-lab3487nm/money/blob/d2bc980/src/money/currency.cr#L85" target="_blank">View source</a>]
+        
+      </div>
+    </div>
+  
+    <div class="entry-detail" id="symbol:String|Nil-instance-method">
+      <div class="signature">
+        
+        def <strong>symbol</strong> : <a href="../String.html">String</a> | Nil
+
+        <a class="method-permalink" href="#symbol%3AString%7CNil-instance-method">#</a>
+      </div>
+      
+        <div class="doc">
+          
+          <p>Currency symbol.</p>
+        </div>
+      
+      <br/>
+      <div>
+        
+          [<a href="https://github.com/storm-smith-lab3487nm/money/blob/d2bc980/src/money/currency.cr#L73" target="_blank">View source</a>]
+        
+      </div>
+    </div>
+  
+    <div class="entry-detail" id="symbol_first?:Bool|Nil-instance-method">
+      <div class="signature">
+        
+        def <strong>symbol_first?</strong> : Bool | Nil
+
+        <a class="method-permalink" href="#symbol_first%3F%3ABool%7CNil-instance-method">#</a>
+      </div>
+      
+        <div class="doc">
+          
+          <p>Should the symbol be placed before the amount?</p>
+        </div>
+      
+      <br/>
+      <div>
+        
+          [<a href="https://github.com/storm-smith-lab3487nm/money/blob/d2bc980/src/money/currency.cr#L88" target="_blank">View source</a>]
+        
+      </div>
+    </div>
+  
+    <div class="entry-detail" id="thousands_separator:String|Nil-instance-method">
+      <div class="signature">
+        
+        def <strong>thousands_separator</strong> : <a href="../String.html">String</a> | Nil
+
+        <a class="method-permalink" href="#thousands_separator%3AString%7CNil-instance-method">#</a>
+      </div>
+      
+        <div class="doc">
+          
+          <p>Thousands separator.</p>
+        </div>
+      
+      <br/>
+      <div>
+        
+          [<a href="https://github.com/storm-smith-lab3487nm/money/blob/d2bc980/src/money/currency.cr#L94" target="_blank">View source</a>]
+        
+      </div>
+    </div>
+  
+    <div class="entry-detail" id="to_s(io:IO):Nil-instance-method">
+      <div class="signature">
+        
+        def <strong>to_s</strong>(io : IO) : Nil
+
+        <a class="method-permalink" href="#to_s%28io%3AIO%29%3ANil-instance-method">#</a>
+      </div>
+      
+        <div class="doc">
+          
+          <p>Appends a string representation corresponding to the <code><a href="../Money/Currency.html#code%3AString-instance-method">#code</a></code> property
+to the given <em>io</em>.</p>
+<pre><code class="language-crystal"><span class="t">Money</span><span class="t">::</span><span class="t">Currency</span>.find(<span class="n">:usd</span>).to_s <span class="c"># =&gt; &quot;USD&quot;</span>
+<span class="t">Money</span><span class="t">::</span><span class="t">Currency</span>.find(<span class="n">:btc</span>).to_s <span class="c"># =&gt; &quot;BTC&quot;</span></code></pre>
+        </div>
+      
+      <br/>
+      <div>
+        
+          [<a href="https://github.com/storm-smith-lab3487nm/money/blob/d2bc980/src/money/currency.cr#L204" target="_blank">View source</a>]
+        
+      </div>
+    </div>
+  
+    <div class="entry-detail" id="type:Type|Nil-instance-method">
+      <div class="signature">
+        
+        def <strong>type</strong> : <a href="../Money/Currency/Type.html">Type</a> | Nil
+
+        <a class="method-permalink" href="#type%3AType%7CNil-instance-method">#</a>
+      </div>
+      
+        <div class="doc">
+          
+          <p>Currency type.</p>
+        </div>
+      
+      <br/>
+      <div>
+        
+          [<a href="https://github.com/storm-smith-lab3487nm/money/blob/d2bc980/src/money/currency.cr#L58" target="_blank">View source</a>]
+        
+      </div>
+    </div>
+  
+
+
+
+</div>
+
+</body>
+</html>
